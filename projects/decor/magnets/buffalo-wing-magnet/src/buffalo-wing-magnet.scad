@@ -19,7 +19,7 @@ $fn = $preview ? 32 : 120;
 // Target overall height of the wing + celery artwork (mm)
 target_height = 75.0;
 // Total thickness of the white base tray (mm)
-base_thickness = 4.8;
+base_thickness = 5.6;
 // Depth of the recessed front insert pockets (mm)
 pocket_depth = 2.0;
 // Height the color inserts sit proud above the white base rim (mm)
@@ -30,8 +30,10 @@ border_thickness = 1.8;
 base_fill_gap = 4.0;
 
 /* [Tolerances & Glue Relief] */
-// Horizontal friction-fit clearance applied to female base pockets (mm)
+// Horizontal friction-fit clearance applied to the wing female base pocket (mm)
 pocket_clearance = 0.10;
+// Tighter horizontal friction-fit clearance for the narrower celery pocket (mm)
+celery_pocket_clearance = 0.02;
 // Depth of the inset glue relief well on each pocket floor (mm)
 glue_well_depth = 0.20;
 // Perimeter shelf width around each pocket floor that supports the insert (mm)
@@ -96,10 +98,10 @@ module base_outline_2d() {
 // Sub-Modules (Design Space)
 // =============================================================================
 
-module insert_pocket_cutter(depth) {
-    // Female pocket expanded by pocket_clearance for friction fit
+module insert_pocket_cutter(depth, clearance = pocket_clearance) {
+    // Female pocket expanded by clearance for friction fit
     linear_extrude(height = depth + EPS)
-        offset(delta = pocket_clearance)
+        offset(delta = clearance)
             children();
 }
 
@@ -140,7 +142,7 @@ module base_tray() {
 
         // Celery insert pocket
         translate([0, 0, pocket_floor_z])
-            insert_pocket_cutter(pocket_depth)
+            insert_pocket_cutter(pocket_depth, celery_pocket_clearance)
                 celery_2d();
 
         // Celery pocket floor glue relief well

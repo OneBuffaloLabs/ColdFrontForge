@@ -13,7 +13,7 @@ The orange wing body and green celery streak sit 1.3 mm proud of the white backi
 
 MODEL VARIANTS & PROJECT FILES
 
-• Plate 1 (Base_White): 4.8 mm white backing tray with 2.0 mm recessed pockets, 0.20 mm glue relief wells, and dual 5x2 mm rear magnet pockets (to prevent spinning).
+• Plate 1 (Base_White): 5.6 mm white backing tray with 2.0 mm recessed pockets, 0.20 mm glue relief wells, and dual 5x2 mm rear magnet pockets (to prevent spinning).
 • Plate 2 (Wing_Orange): 3.3 mm scalloped orange wing insert (sits 1.3 mm proud).
 • Plate 3 (Celery_Green): 3.3 mm tapered green celery stick insert (sits 1.3 mm proud).
 • OpenSCAD Source: Includes a single_10x2 magnet toggle if you prefer one 10x2 mm centered magnet instead of dual 5x2 mm magnets.

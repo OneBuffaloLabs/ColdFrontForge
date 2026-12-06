@@ -11,7 +11,7 @@ A 3-part, glue-optional friction-fit fridge magnet inspired by Buffalo's iconic 
 
 Pre-configured component meshes are located in [`models/v1/`](./models/v1/):
 
-- **White Base Tray:** `models/v1/buffalo-wing-magnet-base-white.stl` — `4.8 mm` structural backing tray with `2.0 mm` recessed pockets, `0.20 mm` glue relief wells, and rear magnet pocket(s).
+- **White Base Tray:** `models/v1/buffalo-wing-magnet-base-white.stl` — `5.6 mm` structural backing tray with `2.0 mm` recessed pockets, `0.20 mm` glue relief wells, and rear magnet pocket(s).
 - **Orange Wing Body:** `models/v1/buffalo-wing-magnet-wing-orange.stl` — `3.3 mm` scalloped wing insert (sits `1.3 mm` proud above the base rim).
 - **Green Celery Streak:** `models/v1/buffalo-wing-magnet-celery-green.stl` — `3.3 mm` tapered celery stick accent (sits `1.3 mm` proud above the base rim).
 
@@ -43,15 +43,16 @@ Open [src/buffalo-wing-magnet.scad](./src/buffalo-wing-magnet.scad) in OpenSCAD 
 - `display_orientation` — `"horizontal"` (default, aligns with `Ctrl+4` Top View) or `"vertical"`
 - `magnet_config` — `"dual_5x2"` (default, two `5.2 × 2.1 mm` pockets) or `"single_10x2"` (one `10.2 × 2.1 mm` pocket)
 - `target_height` — Overall artwork height (Default: `75.0 mm`)
-- `base_thickness` — Total white base thickness (Default: `4.8 mm`)
+- `base_thickness` — Total white base thickness (Default: `5.6 mm`)
 - `pocket_depth` — Recessed pocket depth (Default: `2.0 mm`)
 - `insert_protrusion` — Proud relief height above the base rim (Default: `1.3 mm`)
-- `pocket_clearance` — Horizontal friction-fit offset on female pockets (Default: `0.10 mm`)
+- `pocket_clearance` — Horizontal friction-fit offset on the wing female pocket (Default: `0.10 mm`)
+- `celery_pocket_clearance` — Tighter horizontal friction-fit offset on the narrower celery pocket (Default: `0.02 mm`)
 - `glue_well_depth` — Inset floor relief channel depth (Default: `0.20 mm`)
 
 ## 🧩 Assembly & Troubleshooting
 
-1. **Cool completely:** Let the build plate cool before removing parts so the `4.8 mm` base tray stays dead flat.
+1. **Cool completely:** Let the build plate cool before removing parts so the `5.6 mm` base tray stays dead flat.
 2. **Test-fit inserts dry first:**
    - Seat the **orange wing** into the white base pocket and press firmly with your thumb until it bottoms out on the `1.2 mm` perimeter shelf (`1.3 mm` proud).
    - Seat the **green celery** insert into the diagonal channel.
