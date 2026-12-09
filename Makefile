@@ -17,9 +17,9 @@ PROJECT_TESTER := $(LOGOS_DIR)/clearance-tester
 LOGOS_ALL      := $(PROJECT_BILLS) $(PROJECT_TESTER)
 
 # Magnets
-MAGNETS_DIR          := projects/decor/magnets
-PROJECT_BUFFALO_WING := $(MAGNETS_DIR)/buffalo-wing-magnet
-MAGNETS_ALL          := $(PROJECT_BUFFALO_WING)
+MAGNETS_DIR           := projects/decor/magnets
+PROJECT_CHARGING_WING := $(MAGNETS_DIR)/charging-wing-magnet
+MAGNETS_ALL           := $(PROJECT_CHARGING_WING)
 
 # Printer Mods
 PROJECT_K2_SE  := projects/functional/printer-mods/k2-se-tool-holder
@@ -57,7 +57,7 @@ SCAD_SRCS := $(PROJECT_FROST)/src/frost-bite.scad \
              $(PROJECT_JASON)/src/jason-ball.scad \
              $(PROJECT_BILLS)/src/snapfit_bills.scad \
              $(PROJECT_TESTER)/src/clearance_tester.scad \
-             $(PROJECT_BUFFALO_WING)/src/buffalo-wing-magnet.scad \
+             $(PROJECT_CHARGING_WING)/src/charging-wing-magnet.scad \
              $(PROJECT_K2_SE)/src/k2-se-tool-holder.scad \
              $(PROJECT_K2_SE)/assets/cad/k2_se_test_plate.scad \
              $(PROJECT_SNAPNOTE)/src/snapnote.scad \
@@ -80,7 +80,7 @@ LINT_TARGETS := $(addprefix lint-,$(SCAD_SRCS))
 .PHONY: all clean lint check status set-status set-stage sync-vault help $(PROJECTS) $(PROJECTS_CLEAN) $(LINT_TARGETS) \
         slasher-spheres spheres billy billy-ball ghostface ghostface-ball jason jason-ball \
         snapfit-logos logos bills tester clearance-tester \
-        magnets buffalo-wing buffalo-wing-magnet \
+        magnets charging-wing charging-wing-magnet \
         printer-mods k2-se tool-holder \
         snapnote \
         tcg caddy desk-caddy sorter wedge exhibit \
@@ -106,7 +106,7 @@ ghostface ghostface-ball:          $(PROJECT_GHOST)
 jason jason-ball:                  $(PROJECT_JASON)
 bills:                             $(PROJECT_BILLS)
 tester clearance-tester:           $(PROJECT_TESTER)
-buffalo-wing buffalo-wing-magnet:  $(PROJECT_BUFFALO_WING)
+charging-wing charging-wing-magnet: $(PROJECT_CHARGING_WING)
 k2-se tool-holder:                 $(PROJECT_K2_SE)
 snapnote:                          $(PROJECT_SNAPNOTE)
 caddy desk-caddy:                  $(PROJECT_CADDY)

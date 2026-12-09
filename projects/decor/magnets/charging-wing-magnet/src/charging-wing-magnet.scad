@@ -1,5 +1,5 @@
 // =============================================================================
-// Buffalo Wing Magnet - Multi-Part Press-Fit Fridge Magnet
+// Charging Wing Magnet - Multi-Part Press-Fit Fridge Magnet
 // =============================================================================
 // 3-part friction-fit assembly (white base tray, orange wing, green celery)
 // designed for single-extruder / non-AMS printing with 0.2 mm glue relief

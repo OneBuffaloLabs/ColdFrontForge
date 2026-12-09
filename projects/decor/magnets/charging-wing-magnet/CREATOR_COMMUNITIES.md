@@ -1,12 +1,12 @@
-# Creator Communities Config — Buffalo Wing Magnet
+# Creator Communities Config — Charging Wing Magnet
 
-Publishing metadata and platform inputs for Buffalo Wing Magnet. Use `LISTING.md` for description text and `SUMMARY.md` for short summary text.
+Publishing metadata and platform inputs for Charging Wing Magnet. Use `LISTING.md` for description text and `SUMMARY.md` for short summary text.
 
 ---
 
 ## Universal Tags
 
-`cold-front-forge`, `buffalo-wing-magnet`, `buffalo-wing`, `716`, `charging-wing`, `bills-mafia`, `tailgate-decor`, `no-ams`, `fridge-magnet`, `openscad`
+`cold-front-forge`, `charging-wing-magnet`, `charging-wing`, `buffalo-wing`, `716`, `bills-mafia`, `tailgate-decor`, `no-ams`, `fridge-magnet`, `openscad`
 
 ---
 

@@ -3,11 +3,11 @@ LISTING.md
 Purpose: Production-ready listing copy for creator communities (MakerWorld, Printables, Creality Cloud).
 -->
 
-# Buffalo Wing Magnet — No-AMS 2.5D Press-Fit Fridge Magnet
+# Charging Wing Fridge Magnet — No-AMS 2.5D Press-Fit Magnet
 
 Represent the 716 on your fridge, toolbox, or tailgate cooler!
 
-This Buffalo Wing Magnet is a 3-part, 2.5D layered fridge magnet inspired by Buffalo's favorite game-day snack and iconic stripe silhouette. Modeled from scratch in OpenSCAD, it is engineered for crisp multi-color printing on any single-extruder 3D printer—no AMS, MMU, or mid-print filament swaps required.
+This Charging Wing Fridge Magnet is a 3-part, 2.5D layered fridge magnet inspired by Buffalo's favorite game-day snack and iconic charging-stripe silhouette. Modeled from scratch in OpenSCAD, it is engineered for crisp multi-color printing on any single-extruder 3D printer—no AMS, MMU, or mid-print filament swaps required.
 
 The orange wing body and green celery streak sit 1.3 mm proud of the white backing tray for bold, tactile depth, with 0.10 mm friction-fit pockets and 0.20 mm inset glue relief wells on the pocket floors.
 

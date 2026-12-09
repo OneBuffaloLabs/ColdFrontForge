@@ -1,4 +1,4 @@
-# Buffalo Wing Magnet
+# Charging Wing Magnet
 
 ![Status](https://img.shields.io/badge/Status-Testing-orange)
 ![Lifecycle](https://img.shields.io/badge/Lifecycle-Stage_2-orange)
@@ -11,9 +11,9 @@ A 3-part, glue-optional friction-fit fridge magnet inspired by Buffalo's iconic 
 
 Pre-configured component meshes are located in [`models/v1/`](./models/v1/):
 
-- **White Base Tray:** `models/v1/buffalo-wing-magnet-base-white.stl` — `5.6 mm` structural backing tray with `2.0 mm` recessed pockets, `0.20 mm` glue relief wells, and rear magnet pocket(s).
-- **Orange Wing Body:** `models/v1/buffalo-wing-magnet-wing-orange.stl` — `3.3 mm` scalloped wing insert (sits `1.3 mm` proud above the base rim).
-- **Green Celery Streak:** `models/v1/buffalo-wing-magnet-celery-green.stl` — `3.3 mm` tapered celery stick accent (sits `1.3 mm` proud above the base rim).
+- **White Base Tray:** `models/v1/charging-wing-magnet-base-white.stl` — `5.6 mm` structural backing tray with `2.0 mm` recessed pockets, `0.20 mm` glue relief wells, and rear magnet pocket(s).
+- **Orange Wing Body:** `models/v1/charging-wing-magnet-wing-orange.stl` — `3.3 mm` scalloped wing insert (sits `1.3 mm` proud above the base rim).
+- **Green Celery Streak:** `models/v1/charging-wing-magnet-celery-green.stl` — `3.3 mm` tapered celery stick accent (sits `1.3 mm` proud above the base rim).
 
 ## 🔩 Bill of Materials (BOM)
 
@@ -37,7 +37,7 @@ Pre-configured component meshes are located in [`models/v1/`](./models/v1/):
 
 ## 🛠️ Customizing with OpenSCAD
 
-Open [src/buffalo-wing-magnet.scad](./src/buffalo-wing-magnet.scad) in OpenSCAD or build via `make buffalo-wing-magnet`:
+Open [src/charging-wing-magnet.scad](./src/charging-wing-magnet.scad) in OpenSCAD or build via `make charging-wing-magnet`:
 
 - `render_mode` — `"all"`, `"base"`, `"wing"`, or `"celery"`
 - `display_orientation` — `"horizontal"` (default, aligns with `Ctrl+4` Top View) or `"vertical"`
