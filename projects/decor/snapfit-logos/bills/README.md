@@ -15,7 +15,7 @@ A multi-part, glue-free friction-fit display emblem designed for clean multi-col
 
 ## 📥 Download & Print Profiles
 
-Pre-configured print files and component meshes are located in the [`models/`](./models/) directory:
+Pre-configured `.3mf` print profiles are tracked in [`profiles/`](./profiles/), and component `.stl` meshes are built locally into `models/v2/` via `make bills`:
 
 - **White Backing Plate:** `models/snapfit-bills-base-white.stl` — 6.0 mm structural base with precision recessed pockets.
 - **Blue Body Insert:** `models/snapfit-bills-insert-blue.stl` — Silhouette buffalo body and legs.

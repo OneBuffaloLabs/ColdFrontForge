@@ -42,6 +42,7 @@ ifeq ($(OS),Windows_NT)
 
         MKDIR    = mkdir -p "$(1)"
         RM_F     = $(if $(strip $(1)),rm -f $(1))
+        RM_RF    = $(if $(strip $(1)),rm -rf $(1))
         SYNC_DIR = if [ -d "$(1)" ]; then mkdir -p "$(2)" && cp -R "$(1)/." "$(2)/"; else echo "Warning: Vault path not found: $(1)"; fi
         DEVNULL  = /dev/null
     else
@@ -61,6 +62,7 @@ ifeq ($(OS),Windows_NT)
 
         MKDIR    = if not exist "$(subst /,\,$(1))" mkdir "$(subst /,\,$(1))"
         RM_F     = $(if $(strip $(1)),-del /Q /F $(subst /,\,$(1)) 2>nul || (exit 0))
+        RM_RF    = $(if $(strip $(1)),if exist "$(subst /,\,$(1))" rmdir /S /Q "$(subst /,\,$(1))")
         SYNC_DIR = powershell -NoProfile -Command "if (Test-Path '$(subst /,\,$(1))') { New-Item -ItemType Directory -Force -Path '$(subst /,\,$(2))' | Out-Null; Copy-Item -Recurse -Force '$(subst /,\,$(1))\*' '$(subst /,\,$(2))' } else { Write-Host 'Warning: Vault path not found: $(1)' -ForegroundColor Yellow }"
         DEVNULL  = nul
     endif
@@ -91,6 +93,7 @@ else
 
     MKDIR    = mkdir -p $(1)
     RM_F     = $(if $(strip $(1)),rm -f $(1))
+    RM_RF    = $(if $(strip $(1)),rm -rf $(1))
     SYNC_DIR = if [ -d "$(1)" ]; then mkdir -p "$(2)" && cp -R "$(1)/." "$(2)/"; else echo "Warning: Vault path not found: $(1)"; fi
     DEVNULL  = /dev/null
 endif

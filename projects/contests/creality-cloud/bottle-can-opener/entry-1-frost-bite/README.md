@@ -23,11 +23,11 @@ This model was designed and submitted as part of the **[Creality Cloud Bottle & 
 
 ## 📥 Download & Print Profiles
 
-Pre-configured `.3mf` production profiles are tracked in [`profiles/`](./profiles/), and individual `.stl` meshes are built locally into [`models/`](./models/):
+Pre-configured `.3mf` production profiles are tracked in [`profiles/`](./profiles/), and individual `.stl` meshes are built locally into `models/` via `make frost-bite`:
 
-- **Single Color:** [`models/single/`](./models/single/) — Debossed snowflake emblem, zero color swaps required.
-- **Multi-Color Flush:** [`models/multi-color-flush/`](./models/multi-color-flush/) — Completely flat top surface with inlaid two-tone snowflake.
-- **Multi-Color Embossed:** [`models/multi-color-embossed/`](./models/multi-color-embossed/) — Raised 0.6 mm tactile snowflake emblem.
+- **Single Color:** `models/single/` — Debossed snowflake emblem, zero color swaps required.
+- **Multi-Color Flush:** `models/multi-color-flush/` — Completely flat top surface with inlaid two-tone snowflake.
+- **Multi-Color Embossed:** `models/multi-color-embossed/` — Raised 0.6 mm tactile snowflake emblem.
 
 Also available on creator communities:
 

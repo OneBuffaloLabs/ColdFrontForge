@@ -15,7 +15,7 @@ A multi-part, support-free display sphere merging classic creature-catching geom
 
 ## 📥 Download & Print Profiles
 
-Pre-configured print files and component meshes are organized in the [`models/`](./models/) directory:
+Component `.stl` meshes are built locally into `models/` via `make ghostface`:
 
 - **Shell Components:**
   - `models/ghostface-ball-top.stl` — White upper hemisphere with recessed eye and nose pockets.

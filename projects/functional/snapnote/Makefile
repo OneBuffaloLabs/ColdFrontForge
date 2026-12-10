@@ -67,6 +67,6 @@ $(OUT_DIR)/games/snapnote-%.stl: $(SCAD_DEPS)
 	$(OPENSCAD) $(SCAD_FLAGS) -d $(@:.stl=.deps) -o $@ -D 'part_to_render="$*"' $(SCAD_FILE)
 
 clean:
-	@$(call RM_F,$(TARGETS) $(wildcard $(OUT_DIR)/*.deps) $(wildcard $(OUT_DIR)/*/*.deps))
+	@$(call RM_RF,models)
 
 -include $(wildcard $(OUT_DIR)/*.deps $(OUT_DIR)/*/*.deps)

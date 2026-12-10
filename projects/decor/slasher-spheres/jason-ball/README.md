@@ -15,7 +15,7 @@ A multi-part, support-free display sphere merging classic creature-catching geom
 
 ## 📥 Download & Print Profiles
 
-Pre-configured `.3mf` print profiles are tracked in [`profiles/`](./profiles/), and component `.stl` meshes are built locally into [`models/`](./models/):
+Pre-configured `.3mf` print profiles are tracked in [`profiles/`](./profiles/), and component `.stl` meshes are built locally into `models/` via `make jason`:
 
 - **Shell Components:**
   - `models/jason-ball-top.stl` — Top hemisphere with recessed mask pockets and axe notch.

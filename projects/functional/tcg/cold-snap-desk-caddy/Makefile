@@ -21,6 +21,6 @@ $(OUT_DIR)/%.stl: src/%.scad
 	$(OPENSCAD) $(SCAD_FLAGS) -d $(@:.stl=.deps) -o $@ $<
 
 clean:
-	@$(call RM_F,$(TARGETS) $(wildcard $(OUT_DIR)/*.deps))
+	@$(call RM_RF,models)
 
 -include $(wildcard $(OUT_DIR)/*.deps)

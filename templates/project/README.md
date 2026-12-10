@@ -24,11 +24,11 @@ A brief, 1-2 sentence description of what this model is, what problem it solves,
 
 ## 📥 Download & Print Profiles
 
-Pre-sliced `.3mf` slicer profiles are tracked in [`profiles/`](./profiles/), while individual `.stl` meshes are built locally into [`models/`](./models/) (gitignored) via `make`:
+Pre-sliced `.3mf` slicer profiles are tracked in [`profiles/`](./profiles/), while individual `.stl` meshes are built locally into `models/` via `make` (gitignored):
 
-- **Single Color:** [`models/single/`](./models/single/) — Standard debossed single-material version.
-- **Multi-Color Flush:** [`models/multi-color-flush/`](./models/multi-color-flush/) — Inlaid flat two-tone surface profile.
-- **Multi-Color Embossed:** [`models/multi-color-embossed/`](./models/multi-color-embossed/) — Raised tactile multi-material profile.
+- **Single Color:** `models/single/` — Standard debossed single-material version.
+- **Multi-Color Flush:** `models/multi-color-flush/` — Inlaid flat two-tone surface profile.
+- **Multi-Color Embossed:** `models/multi-color-embossed/` — Raised tactile multi-material profile.
 
 Also available on creator platforms:
 

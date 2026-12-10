@@ -19,23 +19,23 @@ The companion desk caddy combines a `77.2` mm × `77.2` mm pad tray with a front
 
 ## 🗂️ Template Catalog & Downloads
 
-Compiled `.stl` meshes are organized by pack in [`models/`](./models/):
+Compiled `.stl` meshes are built locally by pack into `models/` via `make snapnote`:
 
 | Category | File | Pull Tab | Description |
 | :--- | :--- | :--- | :--- |
-| **Core** | [`models/snapnote-caddy.stl`](./models/snapnote-caddy.stl) | — | All-in-one 3x3 pad tray, 5-slot angled stencil rack, and dual pen wells |
-| **Core** | [`models/snapnote-base.stl`](./models/snapnote-base.stl) | `BASE` | Blank 3x3 registration stencil for custom layouts |
-| **Checklists** | [`models/checklists/snapnote-check.stl`](./models/checklists/snapnote-check.stl) | `CHECK` | 6 ruled lines with `4.0` mm filleted square checkboxes |
-| **Checklists** | [`models/checklists/snapnote-bullet.stl`](./models/checklists/snapnote-bullet.stl) | `BULLET` | 6 ruled lines with `3.6` mm circular bullet apertures |
-| **Checklists** | [`models/checklists/snapnote-lines.stl`](./models/checklists/snapnote-lines.stl) | `LINES` | 7 evenly spaced edge-to-edge ruled lines |
-| **Productivity** | [`models/productivity/snapnote-2x2.stl`](./models/productivity/snapnote-2x2.stl) | `2X2` | Eisenhower 2x2 priority matrix with perimeter margins |
-| **Productivity** | [`models/productivity/snapnote-habit.stl`](./models/productivity/snapnote-habit.stl) | `HABIT` | 7-day weekly habit tracker (Mon–Sun columns × 5 rows) |
-| **Productivity** | [`models/productivity/snapnote-top3.stl`](./models/productivity/snapnote-top3.stl) | `TOP3` | 3 numbered priority rows (`1`, `2`, `3`) with secondary note lines |
-| **Drafting** | [`models/drafting/snapnote-dots.stl`](./models/drafting/snapnote-dots.stl) | `DOTS` | `5.0` mm spaced dot-grid matrix (`15 × 15` over `70` mm × `70` mm) |
-| **Drafting** | [`models/drafting/snapnote-panels.stl`](./models/drafting/snapnote-panels.stl) | `PANELS` | 2x2 storyboard comic panels with `2.0` mm dividers and `1.5` mm fillets |
-| **Drafting** | [`models/drafting/snapnote-iso.stl`](./models/drafting/snapnote-iso.stl) | `ISO` | Non-intersecting `30°`/`-30°`/`90°` isometric wireframe guide |
-| **Games** | [`models/games/snapnote-xo.stl`](./models/games/snapnote-xo.stl) | `XO` | Classic 3x3 Tic-Tac-Toe grid with bridged intersections |
-| **Games** | [`models/games/snapnote-dotbox.stl`](./models/games/snapnote-dotbox.stl) | `DOTBOX` | `5 × 5` Dots & Boxes matrix (`4 × 4` playable boxes) |
+| **Core** | `models/snapnote-caddy.stl` | — | All-in-one 3x3 pad tray, 5-slot angled stencil rack, and dual pen wells |
+| **Core** | `models/snapnote-base.stl` | `BASE` | Blank 3x3 registration stencil for custom layouts |
+| **Checklists** | `models/checklists/snapnote-check.stl` | `CHECK` | 6 ruled lines with `4.0` mm filleted square checkboxes |
+| **Checklists** | `models/checklists/snapnote-bullet.stl` | `BULLET` | 6 ruled lines with `3.6` mm circular bullet apertures |
+| **Checklists** | `models/checklists/snapnote-lines.stl` | `LINES` | 7 evenly spaced edge-to-edge ruled lines |
+| **Productivity** | `models/productivity/snapnote-2x2.stl` | `2X2` | Eisenhower 2x2 priority matrix with perimeter margins |
+| **Productivity** | `models/productivity/snapnote-habit.stl` | `HABIT` | 7-day weekly habit tracker (Mon–Sun columns × 5 rows) |
+| **Productivity** | `models/productivity/snapnote-top3.stl` | `TOP3` | 3 numbered priority rows (`1`, `2`, `3`) with secondary note lines |
+| **Drafting** | `models/drafting/snapnote-dots.stl` | `DOTS` | `5.0` mm spaced dot-grid matrix (`15 × 15` over `70` mm × `70` mm) |
+| **Drafting** | `models/drafting/snapnote-panels.stl` | `PANELS` | 2x2 storyboard comic panels with `2.0` mm dividers and `1.5` mm fillets |
+| **Drafting** | `models/drafting/snapnote-iso.stl` | `ISO` | Non-intersecting `30°`/`-30°`/`90°` isometric wireframe guide |
+| **Games** | `models/games/snapnote-xo.stl` | `XO` | Classic 3x3 Tic-Tac-Toe grid with bridged intersections |
+| **Games** | `models/games/snapnote-dotbox.stl` | `DOTBOX` | `5 × 5` Dots & Boxes matrix (`4 × 4` playable boxes) |
 
 ## 🖨️ Slicer Settings & Tolerances
 

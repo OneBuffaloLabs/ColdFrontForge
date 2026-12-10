@@ -25,6 +25,6 @@ models/test-plate/k2_se_test_plate.stl: $(PLATE_SCAD)
 	$(OPENSCAD) $(SCAD_FLAGS) -d $(@:.stl=.deps) -o $@ $(PLATE_SCAD)
 
 clean:
-	@$(call RM_F,$(TARGETS) models/*/*.deps)
+	@$(call RM_RF,models)
 
 -include $(wildcard models/*/*.deps)

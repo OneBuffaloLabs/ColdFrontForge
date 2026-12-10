@@ -32,6 +32,6 @@ $(OUT_DIR)/charging-wing-magnet-celery-green.stl: $(SCAD_FILE)
 	$(OPENSCAD) $(SCAD_FLAGS) -d $(@:.stl=.deps) -o $@ -D 'render_mode="celery"' $(SCAD_FILE)
 
 clean:
-	@$(call RM_F,$(TARGETS) $(wildcard $(OUT_DIR)/*.deps))
+	@$(call RM_RF,models)
 
 -include $(wildcard $(OUT_DIR)/*.deps)

@@ -9,7 +9,7 @@ A 3-part, glue-optional friction-fit fridge magnet inspired by Buffalo's iconic 
 
 ## 📥 Model Files
 
-Pre-configured component meshes are located in [`models/v1/`](./models/v1/):
+Pre-configured `.3mf` print profiles are tracked in [`profiles/`](./profiles/), and component `.stl` meshes are built locally into `models/v1/` via `make charging-wing-magnet`:
 
 - **White Base Tray:** `models/v1/charging-wing-magnet-base-white.stl` — `5.6 mm` structural backing tray with `2.0 mm` recessed pockets, `0.20 mm` glue relief wells, and rear magnet pocket(s).
 - **Orange Wing Body:** `models/v1/charging-wing-magnet-wing-orange.stl` — `3.3 mm` scalloped wing insert (sits `1.3 mm` proud above the base rim).

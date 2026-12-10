@@ -15,10 +15,10 @@ A museum-grade tabletop card plinth and easel engineered to showcase high-value 
 
 ## 📥 Download & Print Profiles
 
-Pre-rendered `.stl` files are organized in the [`models/`](./models/) directory:
+STL meshes are built locally into `models/` via `make exhibit`:
 
-- **Pedestal & Easel:** [`models/cold-snap-exhibit.stl`](./models/cold-snap-exhibit.stl) — Monolithic pedestal plinth with integrated A-frame spine.
-- **Museum Plaque:** [`models/cold-snap-exhibit-plaque.stl`](./models/cold-snap-exhibit-plaque.stl) — Classical notched-corner museum placard insert for multi-color or silk metallic accents.
+- **Pedestal & Easel:** `models/cold-snap-exhibit.stl` — Monolithic pedestal plinth with integrated A-frame spine.
+- **Museum Plaque:** `models/cold-snap-exhibit-plaque.stl` — Classical notched-corner museum placard insert for multi-color or silk metallic accents.
 
 ## 🏛️ Design & Engineering Highlights
 

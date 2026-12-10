@@ -25,6 +25,6 @@ $(OUT_DIR)/cold-snap-exhibit-plaque.stl: $(SCAD_FILE)
 	$(OPENSCAD) $(SCAD_FLAGS) -d $(@:.stl=.deps) -o $@ -D 'part_to_render="plaque"' $(SCAD_FILE)
 
 clean:
-	@$(call RM_F,$(TARGETS) $(wildcard $(OUT_DIR)/*.deps))
+	@$(call RM_RF,models)
 
 -include $(wildcard $(OUT_DIR)/*.deps)

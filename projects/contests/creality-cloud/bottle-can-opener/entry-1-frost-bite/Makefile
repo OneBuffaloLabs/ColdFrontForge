@@ -43,6 +43,6 @@ models/multi-color-embossed/frost-bite-embossed-snowflake.stl: $(SCAD_FILE)
 	$(OPENSCAD) $(SCAD_FLAGS) -d $(@:.stl=.deps) -o $@ -D 'PART="snowflake"' -D 'LOGO_STYLE="embossed"' $(SCAD_FILE)
 
 clean:
-	@$(call RM_F,$(TARGETS) models/*/*.deps)
+	@$(call RM_RF,models)
 
 -include $(wildcard models/*/*.deps)
