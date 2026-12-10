@@ -77,7 +77,7 @@ SCAD_SRCS := $(PROJECT_FROST)/src/frost-bite.scad \
              $(PROJECT_HELPERS)/filler.scad
 LINT_TARGETS := $(addprefix lint-,$(SCAD_SRCS))
 
-.PHONY: all clean lint check status set-status set-stage sync-vault help $(PROJECTS) $(PROJECTS_CLEAN) $(LINT_TARGETS) \
+.PHONY: all clean lint check status set-status set-stage sync-vault optimize-media help $(PROJECTS) $(PROJECTS_CLEAN) $(LINT_TARGETS) \
         slasher-spheres spheres billy billy-ball ghostface ghostface-ball jason jason-ball \
         snapfit-logos logos bills tester clearance-tester \
         magnets charging-wing charging-wing-magnet \
@@ -136,6 +136,10 @@ status:
 set-status set-stage:
 	@$(PYTHON) scripts/repo_status.py --project "$(project)" --stage "$(stage)"
 
+# Optimize project media photos to WebP via TinyPNG (post-listing wrap-up)
+optimize-media:
+	@$(PYTHON) scripts/optimize_media.py $(if $(project),--project "$(project)",--all) --delete-originals --update-links
+
 # Synchronize private commercial assets from Vault into local .vault-cache/
 sync-vault:
 	@echo ">>> Synchronizing Vault assets to $(VAULT_CACHE_DIR)..."
@@ -154,6 +158,7 @@ help:
 	$(info   make lint                              Syntax and warning verification on all .scad models)
 	$(info   make status                            Show project status dashboard)
 	$(info   make set-status project=X stage=Y      Update project lifecycle stage (1-5 or name))
+	$(info   make optimize-media [project=X]        Convert media photos to WebP via TinyPNG)
 	$(info   make sync-vault                        Pull commercial assets from Vault into .vault-cache/)
 	$(info )
 	$(info Categories:)

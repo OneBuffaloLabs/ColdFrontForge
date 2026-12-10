@@ -64,7 +64,20 @@ make status
 
 # Update a project's lifecycle stage (1=Draft, 2=Testing, 3=Validation, 4=Released, 5=Archived)
 make set-status project=billy stage=4
+
+# Convert project photos to resized WebP via TinyPNG (optional, post-listing wrap-up)
+make optimize-media project=billy
 ```
+
+### Optional: Media Optimization (TinyPNG)
+
+To run `make optimize-media` (converts `.jpg`/`.png` project photos to resized `.webp` via `scripts/optimize_media.py`):
+
+```bash
+pip install tinify
+```
+
+Then set `TINIFY_API_KEY` in your shell environment or a local `.env` file at the repo root (`.env` is gitignored).
 
 ---
 

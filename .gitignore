@@ -18,3 +18,8 @@ desktop.ini
 AGENTS.md
 .obl/
 .vault-cache/
+
+# Environment & API Credentials
+.env
+.env.*
+!.env.template
