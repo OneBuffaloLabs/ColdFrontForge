@@ -3,36 +3,26 @@ LISTING.md
 Purpose: Production-ready listing copy for creator communities (MakerWorld, Printables, Creality Cloud).
 -->
 
-# Charging Wing Fridge Magnet — No-AMS 2.5D Press-Fit Magnet
+# Charging Wing Fridge Magnet
 
-Represent the 716 on your fridge, toolbox, or tailgate cooler!
+Rep the 716 on your fridge, toolbox, or tailgate cooler!
 
-This Charging Wing Fridge Magnet is a 3-part, 2.5D layered fridge magnet inspired by Buffalo's favorite game-day snack and iconic charging-stripe silhouette. Modeled from scratch in OpenSCAD, it is engineered for crisp multi-color printing on any single-extruder 3D printer—no AMS, MMU, or mid-print filament swaps required.
+This is a 3-piece layered fridge magnet inspired by Buffalo's favorite game-day snack. Each color prints as its own separate part (white base, orange wing, green celery), so **no AMS or multi-color printer is needed**—just print the three colors and press them together.
 
-The orange wing body and green celery streak sit 1.3 mm proud of the white backing tray for bold, tactile depth, with 0.10 mm friction-fit pockets and 0.20 mm inset glue relief wells on the pocket floors.
+The wing and celery pieces have a snug fit and sit raised above the white border. For long-term hold (especially if it gets pulled off the fridge a lot), a small dab of super glue is recommended.
 
-MODEL VARIANTS & PROJECT FILES
+WHAT'S INCLUDED
 
-• Plate 1 (Base_White): 5.6 mm white backing tray with 2.0 mm recessed pockets, 0.20 mm glue relief wells, and dual 5x2 mm rear magnet pockets (to prevent spinning).
-• Plate 2 (Wing_Orange): 3.3 mm scalloped orange wing insert (sits 1.3 mm proud).
-• Plate 3 (Celery_Green): 3.3 mm tapered green celery stick insert (sits 1.3 mm proud).
-• OpenSCAD Source: Includes a single_10x2 magnet toggle if you prefer one 10x2 mm centered magnet instead of dual 5x2 mm magnets.
-
-RECOMMENDED PRINT SETTINGS
-
-• Orientation: Flat on the build plate, face up (no supports needed).
-• Material: PLA or PLA+ (stiff filament gives the cleanest press-fit).
-• Layer Height: 0.20 mm (or 0.16 mm for finer top-surface relief).
-• Wall Generator: Arachne (mandatory to cleanly resolve the narrow celery tip and tight wing notches).
-• Wall Loops: 3 perimeters.
-• Infill: 15% Gyroid.
-• Elephant Foot Compensation: 0.15 mm (helps inserts seat cleanly without trimming).
+• Base (White) STL
+• Wing (Orange) STL
+• Celery (Green) STL
+• Note: If you want to check out the OpenSCAD code or make your own tweaks, you can find the source file on our ColdFrontForge GitHub repo.
 
 HARDWARE & ASSEMBLY
 
-• Magnets: 2x 5x2 mm neodymium disc magnets (default STL) or 1x 10x2 mm magnet (via OpenSCAD).
-• Optional CA Glue: Tiny drop in the 0.20 mm floor relief wells and magnet pockets for permanent retention.
-• Assembly: Let parts cool completely on the build plate, dry-fit the wing and celery inserts into the white base tray, press firmly until seated, and press the magnet(s) into the rear pockets.
+• Magnets: 2x 5x2 mm neodymium disc magnets.
+• Super Glue (Recommended): A tiny drop under the wing/celery pieces and inside the magnet holes keeps everything locked in long-term.
+• Assembly: Let the parts cool on the build plate so they stay flat. Test-fit the wing and celery into the white base first, then glue them in place and press the magnets into the back. (Tip: mirror the orange and green pieces in your slicer if you want the textured bed finish on top.)
 
 Disclaimer: This is an original parody and fan-art design created for personal, non-commercial use only. It is not affiliated with, sponsored by, authorized by, or endorsed by the Buffalo Bills or the National Football League (NFL).
 

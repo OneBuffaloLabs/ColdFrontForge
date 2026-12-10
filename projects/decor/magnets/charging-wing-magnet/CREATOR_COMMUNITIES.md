@@ -1,6 +1,6 @@
-# Creator Communities Config — Charging Wing Magnet
+# Creator Communities Config — Charging Wing Fridge Magnet
 
-Publishing metadata and platform inputs for Charging Wing Magnet. Use `LISTING.md` for description text and `SUMMARY.md` for short summary text.
+Publishing metadata and platform inputs for Charging Wing Fridge Magnet. Use `LISTING.md` for description text and `SUMMARY.md` for short summary text.
 
 ---
 
@@ -14,7 +14,7 @@ Publishing metadata and platform inputs for Charging Wing Magnet. Use `LISTING.m
 
 - **Categories:** Household > Home Decor / Magnets
 - **Profiles / Plates:**
-  - 3-Plate Single-Extruder Profile: `base-white`, `wing-orange`, `celery-green` (all 180×180+ beds)
+  - 3-Plate Single-Extruder Profile: `base-white`, `wing-orange`, `celery-green` (all 180×180+ beds; `.3mf` also includes 10-magnet batch plates)
   - 1-Plate Multi-Color Assembly (optional): AMS/CFS users can merge STLs
 
 ---
@@ -22,12 +22,12 @@ Publishing metadata and platform inputs for Charging Wing Magnet. Use `LISTING.m
 ## Printables
 
 - **Category:** Household > Other House Equipment / Magnets
-- **Files:** Attach `.3mf` print files as primary, individual `.stl` files in Model Files (`models/v1/`).
+- **Files:** Attach `.3mf` print files as primary, individual `.stl` files in Model Files (`models/v1/`). Do not upload `.scad` (source lives on the ColdFrontForge GitHub repo).
 
 ---
 
 ## Creality Cloud
 
-- **Category:** Home & Decor / Fridge Magnets
-- **Model Files:** Upload `.stl` and `.3mf` packages.
+- **Category:** Household > Home Decorations & Ornaments
+- **Model Files:** Upload `.stl` and `.3mf` packages only (source lives on the ColdFrontForge GitHub repo).
 - **Note:** External links are stripped; plain text only (use `LISTING.md` verbatim).

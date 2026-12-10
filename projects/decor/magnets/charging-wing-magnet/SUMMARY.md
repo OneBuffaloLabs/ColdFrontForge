@@ -1,3 +1,3 @@
 # Short Summary
 
-3-part press-fit Charging Wing & Celery fridge magnet—no AMS needed, 1.3 mm proud inserts, dual 5x2 or 10x2 mm magnets.
+3-part Charging Wing & Celery fridge magnet—each color prints separately with no AMS needed and snaps together with a clean raised finish.
