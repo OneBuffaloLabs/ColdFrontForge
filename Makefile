@@ -82,7 +82,8 @@ SCAD_SRCS := $(PROJECT_FROST)/src/frost-bite.scad \
              $(PROJECT_EXHIBIT)/src/cold-snap-exhibit.scad \
              $(PROJECT_HELPERS)/core.scad \
              $(PROJECT_HELPERS)/filler.scad \
-             $(PROJECT_CLICKER_HELPER)/mx_clicker.scad
+             $(PROJECT_CLICKER_HELPER)/mx_clicker.scad \
+             $(PROJECT_CLICKER_HELPER)/mx_clicker_jig.scad
 LINT_TARGETS := $(addprefix lint-,$(SCAD_SRCS))
 
 .PHONY: all clean lint check status set-status set-stage sync-vault optimize-media help $(PROJECTS) $(PROJECTS_CLEAN) $(LINT_TARGETS) \
