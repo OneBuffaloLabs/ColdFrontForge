@@ -5,24 +5,32 @@ Formatting Rules:
 1. Use clean, plain-text compatible structure (bullet points using •).
 2. No emojis anywhere.
 3. No hardcoded Markdown links in the body so it pastes cleanly into WYSIWYG platform boxes.
-4. Keep it conversational, down-to-earth, and easy to read at a glance.
-5. Only include "Brim" if the print actually needs one (default is off/not needed).
+4. Keep it simple, conversational, and human-sounding—avoid technical CAD/measurement jargon (no pocket depths, tolerances, or exact mm dimensions).
+5. Skip PRINT SETTINGS when uploading a `.3mf` (platforms already read and display those from the `.3mf`).
+6. Do not imply `.scad` files are included in the download; point interested makers to the ColdFrontForge GitHub repo instead.
 -->
 
-# [Model Name] — [Short Subtitle / Primary Function]
+# [Model Name]
 
-[1-2 short paragraphs explaining what the model is, the everyday problem it solves, and how you use it. Weave the standout features, compatibility notes, and fitment right into the text naturally. Talk like a real person sharing a tool they designed, not a corporate sales pitch.]
+[1-2 short, natural paragraphs explaining what the model is, how it prints (e.g., separate color parts with no AMS needed), and how it fits/assembles (e.g., snug fit, whether super glue is recommended for long-term hold).]
 
-Files are open-source and customizable via OpenSCAD under the Cold Front Forge project.
+WHAT'S INCLUDED
 
-<!-- OPTIONAL: MODEL VARIANTS (Include only if there are distinct sizes or editions) -->
+• [Part 1] STL
+• [Part 2] STL
+• Note: If you want to check out the OpenSCAD code or make your own tweaks, you can find the source file on our ColdFrontForge GitHub repo.
 
-EDITIONS & FILES
+<!-- OPTIONAL: HARDWARE & ASSEMBLY (Include if non-printed parts, glue, or assembly tips are needed) -->
 
-• [Variant 1]: [Brief explanation of size, bed requirement, or what it holds].
-• [Variant 2]: [Brief explanation of size, bed requirement, or what it holds].
+HARDWARE & ASSEMBLY
+
+• [Hardware, e.g., Magnets / Switches]: [Simple quantity & size].
+• [Glue, if helpful]: [Simple note, e.g., A tiny drop of super glue keeps everything locked in long-term].
+• Assembly: [Simple, plain-English assembly & build-plate cool-down tip].
 
 <!-- END OPTIONAL -->
+
+<!-- OPTIONAL: PRINT SETTINGS (Skip on Creality Cloud / MakerWorld if a configured .3mf is attached) -->
 
 RECOMMENDED PRINT SETTINGS
 
@@ -32,8 +40,7 @@ RECOMMENDED PRINT SETTINGS
 • Walls: [3 or 4 perimeters].
 • Infill: [15% Gyroid or Grid].
 
-<!-- Include the line below ONLY if the model has a narrow footprint, tall profile, or prone to lifting -->
-<!-- • Brim: Recommended (5 mm outer brim) for bed adhesion. -->
+<!-- END OPTIONAL -->
 
 <!-- OPTIONAL: MULTI-COLOR (AMS / CFS) (Include only if multi-color profiles are provided) -->
 
