@@ -341,6 +341,22 @@ def update_root_readme(rel_path: str, stage_num: int, root: Path = REPO_ROOT) ->
     return updated
 
 
+def has_unoptimized_media(project_dir: Path) -> bool:
+    """Return True if project has unoptimized .jpg/.jpeg/.png photos outside renders/."""
+    media_dir = project_dir / "assets" / "media"
+    if not media_dir.is_dir():
+        return False
+    for path in media_dir.rglob("*"):
+        if not path.is_file():
+            continue
+        if path.suffix.lower() not in {".jpg", ".jpeg", ".png"}:
+            continue
+        if "renders" in path.relative_to(media_dir).parts:
+            continue
+        return True
+    return False
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Cold Front Forge project status dashboard and lifecycle updater."
@@ -378,6 +394,10 @@ def main() -> int:
             print(
                 f"Warning: No matching row for '{rel_path}' found in root README.md.",
                 file=sys.stderr,
+            )
+        if stage_num == 4 and has_unoptimized_media(target_dir):
+            print(
+                f"Tip: Once marketplace listings are uploaded, run: make optimize-media project={target_dir.name}"
             )
         return 0
 
