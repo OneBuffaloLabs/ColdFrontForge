@@ -1,14 +1,91 @@
-# Charging Wing Clicker
+# Charging Wing Fidget Clicker / Charging Wing Keychain Clicker
 
-A 2-part multicolor Kailh Box Jade fidget & keychain clicker adapted from the shared Charging Wing SVG artwork (`projects/helpers/assets/charging-wing/`).
+![Status](https://img.shields.io/badge/Status-Draft-yellow)
+![Lifecycle](https://img.shields.io/badge/Lifecycle-Stage_1-yellow)
 
-## Overview
-- **Top Cap (`cap_white`, `cap_orange`, `cap_green`):** Single-piece multicolor print (white backing + raised orange wing and green celery relief, no press-fit pockets or glue wells). Exportable as separate aligned color bodies for AMS/MMU painting or printed with manual filament swaps.
-- **Bottom Base (`base`):** Houses a snap-in 14.0 × 14.0 mm Kailh Box Jade switch socket (`1.5 mm` retention ledge, `9.0 mm` pin cavity), optional anti-wobble guide bore, and optional keychain loop using `projects/helpers/clicker/mx_clicker.scad`.
-- **Shared Assets:** Imports `wing_body.svg` and `celery_streak.svg` directly from `projects/helpers/assets/charging-wing/` without duplicating files.
+> **Release Status:** Stage 1 (Draft) — CAD & STL export ready for test printing.
 
-## Build
+A 2-part multicolor mechanical switch fidget & keychain clicker adapted from the shared Charging Wing SVG artwork (`projects/helpers/assets/charging-wing/`). Features a flush 3-color cap (white, orange, green) and a base (standard or keychain variant) that houses a standard mechanical keyboard switch.
+
+<!-- markdownlint-disable MD033 -->
+<p align="center">
+    <img src="assets/media/renders/hero.png" alt="Charging Wing Fidget Clicker Hero" width="600">
+</p>
+<!-- markdownlint-enable MD033 -->
+
+## 📥 Download & Print Profiles
+
+Pre-sliced `.3mf` slicer profiles are tracked in [`profiles/`](./profiles/), while individual `.stl` meshes are built locally into `models/v1/` via `make` (gitignored):
+
+- **Cap (3-Color Flush):**
+  - `models/v1/charging-wing-clicker-cap-white.stl` — White cap body with recessed switch pocket and Box-compatible stem
+  - `models/v1/charging-wing-clicker-cap-orange.stl` — Flush orange wing inlay (`0.8 mm`)
+  - `models/v1/charging-wing-clicker-cap-green.stl` — Flush green celery inlay (`0.8 mm`)
+- **Base Variants:**
+  - `models/v1/charging-wing-clicker-base.stl` — Desk fidget base (no keychain)
+  - `models/v1/charging-wing-clicker-base-keychain.stl` — Keychain base (`4.0 mm` keyring tab)
+
+## 🖨️ Recommended Print Settings
+
+### Structural Settings (All Variants)
+
+- **Primary Material:** PLA / PLA+
+- **Wall Generator:** Arachne
+- **Layer Height:** `0.20 mm` (4 solid flush color layers at `0.8 mm` inlay depth)
+- **Wall Loops:** `3`
+- **Top / Bottom Shells:** `5` top, `4` bottom
+- **Infill:** `15%–20%` Gyroid
+- **Supports:** None required
+- **Brim:** None required on clean PEI
+
+### Multi-Color Print Profiles (CFS / AMS)
+
+- **Orientation:** Print the cap **face-down** (`Z = 0` on the bed) and the base upright.
+- **Multi-Part Import:** Load `cap-white`, `cap-orange`, and `cap-green` together as a single multi-part object and assign White, Orange, and Green filaments.
+- **Prime Tower:** Enabled (Width: `35 mm`, Brim: `5 mm`)
+- **Sparse Layers:** Enable "No sparse layers (beta)" to reduce prime tower waste on single-color layers
+- **Top Surface Pattern:** `Monotonic` or `Monotonic Line`
+
+## 🔩 Hardware Required
+
+- **1× Mechanical Keyboard Switch** — Standard 3-pin or 5-pin MX-style mechanical switch (snap-in fit; blind 5-pin relief holes in the base floor accommodate center poles and contact pins).
+- **1× Keyring / Lanyard** *(optional, for `charging-wing-clicker-base-keychain.stl`)*.
+
+## 🛠️ Customizing with OpenSCAD
+
+Because this design is parametric, you can easily adjust dimensions or tolerances using `src/charging-wing-clicker.scad`.
+
+**Key Variables:**
+
+- `render_mode` — `"all"`, `"exploded"`, `"cap"`, `"cap_white"`, `"cap_orange"`, `"cap_green"`, `"base"`, or `"base_keychain"`
+- `enable_keychain` — Toggle keychain tab on `"base"`, `"all"`, and `"exploded"` (`false` by default)
+- `target_height` — Artwork height (`50.0 mm` default)
+- `stem_slit_w` — Cross (`+`) stem slit width (`1.32 mm` default)
+
+### Automated Builds with Make
+
 ```bash
+# Build all component STLs into models/v1/
 make charging-wing-clicker
+
+# Build all clicker projects
+make clickers
+
+# Build an individual part
+make -C projects/decor/clickers/charging-wing-clicker base_keychain
+
+# Clean generated meshes
+make -C projects/decor/clickers/charging-wing-clicker clean
 ```
-Exports STLs to `models/v1/`.
+
+## 🧩 Assembly Instructions
+
+1. Allow all printed parts to cool completely on the build plate before removing.
+2. Press the mechanical switch straight down into the base socket until the side clips snap under the retention ledge.
+3. Align the top cap over the switch stem and press straight down until seated.
+
+---
+
+_Part of the [Cold Front Forge](https://github.com/OneBuffaloLabs/ColdFrontForge) open-source collection. Licensed under CC BY-NC-SA 4.0._
+
+_Looking for finished physical prints or custom colors? Visit our shop: [coldfrontforge.etsy.com](https://coldfrontforge.etsy.com)_
