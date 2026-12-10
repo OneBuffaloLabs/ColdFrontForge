@@ -6,7 +6,7 @@ Publishing metadata and platform inputs for SnapNote. Use `LISTING.md` for descr
 
 ## Universal Tags
 
-`cold-front-forge`, `snapnote`, `sticky-note`, `stencil`, `desk-organizer`
+`cold front forge`, `snapnote`, `sticky-note`, `stencil`, `desk-organizer`
 
 ---
 

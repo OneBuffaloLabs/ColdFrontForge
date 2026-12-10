@@ -1,9 +1,9 @@
 # Charging Wing Magnet
 
-![Status](https://img.shields.io/badge/Status-Testing-orange)
-![Lifecycle](https://img.shields.io/badge/Lifecycle-Stage_2-orange)
+![Status](https://img.shields.io/badge/Status-Released-green)
+![Lifecycle](https://img.shields.io/badge/Lifecycle-Stage_4-green)
 
-> **Release Status:** Stage 2 (Testing) — Prototyping & tolerance testing.
+> **Release Status:** Stage 4 (Released) — Verified & ready for community printing.
 
 A 3-part, glue-optional friction-fit fridge magnet inspired by Buffalo's iconic wing-and-celery combo and classic Bills-style stripe silhouette—engineered for crisp multi-color printing on any single-extruder printer without an AMS/MMU.
 
@@ -14,6 +14,12 @@ Pre-configured component meshes are located in [`models/v1/`](./models/v1/):
 - **White Base Tray:** `models/v1/charging-wing-magnet-base-white.stl` — `5.6 mm` structural backing tray with `2.0 mm` recessed pockets, `0.20 mm` glue relief wells, and rear magnet pocket(s).
 - **Orange Wing Body:** `models/v1/charging-wing-magnet-wing-orange.stl` — `3.3 mm` scalloped wing insert (sits `1.3 mm` proud above the base rim).
 - **Green Celery Streak:** `models/v1/charging-wing-magnet-celery-green.stl` — `3.3 mm` tapered celery stick accent (sits `1.3 mm` proud above the base rim).
+
+### Community Downloads
+
+- [MakerWorld](https://makerworld.com/en/models/3785271-charging-wing-fridge-magnet)
+- [Printables](https://www.printables.com/model/1949915-charging-wing-fridge-magnet)
+- [Creality Cloud](https://www.crealitycloud.com/model-detail/charging-wing-fridge-magnet)
 
 ## 🔩 Bill of Materials (BOM)
 

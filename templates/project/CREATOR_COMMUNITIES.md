@@ -11,7 +11,8 @@ Publishing metadata and platform inputs for [Model Name]. Use `LISTING.md` for d
 
 ## Universal Tags
 
-`cold-front-forge`, `[product-line]`, `[primary-function]`, `[use-category]`
+<!-- Use spaces instead of hyphens (most platforms treat multi-word tags as space-separated) -->
+`cold front forge`, `[product line]`, `[primary function]`, `[use category]`
 
 ---
 
@@ -21,6 +22,7 @@ Publishing metadata and platform inputs for [Model Name]. Use `LISTING.md` for d
 - **Profiles / Plates:**
   - [Profile 1]: [Variant / Bed size]
   - [Profile 2]: [Variant / Bed size]
+- **3MF Note:** Convert Creality/non-Bambu `.3mf` files for MakerWorld using `https://meshory.com/3mf-converter`.
 
 ---
 

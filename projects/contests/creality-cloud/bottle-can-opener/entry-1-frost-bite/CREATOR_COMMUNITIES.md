@@ -6,7 +6,7 @@ Publishing metadata and platform inputs for Frost Bite. Use `LISTING.md` for des
 
 ## Universal Tags
 
-`cold-front-forge`, `can-opener`, `can-tab-opener`, `keychain-tool`, `edc`, `everyday-carry`, `soda-can-opener`, `beer-can-opener`, `functional-print`, `parametric`
+`cold front forge`, `can-opener`, `can-tab-opener`, `keychain-tool`, `edc`, `everyday-carry`, `soda-can-opener`, `beer-can-opener`, `functional-print`, `parametric`
 
 ---
 

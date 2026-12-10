@@ -6,7 +6,7 @@ Publishing metadata and platform inputs for Cold Snap Wedge. Use `LISTING.md` fo
 
 ## Universal Tags
 
-`cold-front-forge`, `coldsnap`, `tcg`, `card-divider`, `card-storage`, `mtg`, `pokemon`, `bcw`, `card-stopper`, `organizer`
+`cold front forge`, `coldsnap`, `tcg`, `card-divider`, `card-storage`, `mtg`, `pokemon`, `bcw`, `card-stopper`, `organizer`
 
 ---
 

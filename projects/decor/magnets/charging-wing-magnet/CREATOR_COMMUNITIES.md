@@ -6,13 +6,13 @@ Publishing metadata and platform inputs for Charging Wing Fridge Magnet. Use `LI
 
 ## Universal Tags
 
-`cold-front-forge`, `charging-wing-magnet`, `charging-wing`, `buffalo-wing`, `716`, `bills-mafia`, `tailgate-decor`, `no-ams`, `fridge-magnet`, `openscad`
+`cold front forge`, `charging wing magnet`, `charging wing`, `buffalo wing`, `716`, `bills mafia`, `tailgate decor`, `no ams`, `fridge magnet`, `openscad`
 
 ---
 
 ## MakerWorld
 
-- **Categories:** Household > Home Decor / Magnets
+- **Categories:** Art > 2D Art
 - **Profiles / Plates:**
   - 3-Plate Single-Extruder Profile: `base-white`, `wing-orange`, `celery-green` (all 180×180+ beds; `.3mf` also includes 10-magnet batch plates)
   - 1-Plate Multi-Color Assembly (optional): AMS/CFS users can merge STLs
@@ -21,7 +21,7 @@ Publishing metadata and platform inputs for Charging Wing Fridge Magnet. Use `LI
 
 ## Printables
 
-- **Category:** Household > Other House Equipment / Magnets
+- **Category:** Household > Kitchen
 - **Files:** Attach `.3mf` print files as primary, individual `.stl` files in Model Files (`models/v1/`). Do not upload `.scad` (source lives on the ColdFrontForge GitHub repo).
 
 ---
