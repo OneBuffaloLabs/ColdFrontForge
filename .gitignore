@@ -1,7 +1,8 @@
-# OpenSCAD Backup & Build Dependency Files
+# OpenSCAD Backup, Build Dependency & Compiled Mesh Files
 *~
 *.bak
 *.deps
+*.stl
 
 # Slicer Output (Never commit G-code, it's specific to your printer!)
 *.gcode
