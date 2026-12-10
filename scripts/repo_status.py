@@ -316,7 +316,7 @@ def update_project_readme(project_dir: Path, stage_num: int) -> None:
 
 
 def update_root_readme(rel_path: str, stage_num: int, root: Path = REPO_ROOT) -> bool:
-    """Update the matching project row in the root README.md project matrix table."""
+    """Update or insert the matching project row in the root README.md project matrix table."""
     root_readme = root / "README.md"
     if not root_readme.is_file():
         return False
@@ -328,13 +328,41 @@ def update_root_readme(rel_path: str, stage_num: int, root: Path = REPO_ROOT) ->
     lines = root_readme.read_text(encoding="utf-8").splitlines(keepends=True)
     updated = False
     new_lines: list[str] = []
+    in_matrix = False
+    last_table_idx = -1
 
-    for line in lines:
-        if line.lstrip().startswith("|") and rel_path in line:
-            line = STATUS_BADGE_RE.sub(f"Status-{name}-{color}", line)
-            line = re.sub(r"\bStage\s+\d+\b", f"Stage {stage_num}", line)
-            updated = True
+    for idx, line in enumerate(lines):
+        if "## 📊 Project Matrix" in line or "## Project Matrix" in line:
+            in_matrix = True
+        elif in_matrix and line.strip() == "---":
+            in_matrix = False
+
+        if line.lstrip().startswith("|"):
+            if in_matrix:
+                last_table_idx = idx
+            if rel_path in line:
+                line = STATUS_BADGE_RE.sub(f"Status-{name}-{color}", line)
+                line = re.sub(r"\bStage\s+\d+\b", f"Stage {stage_num}", line)
+                updated = True
         new_lines.append(line)
+
+    if not updated and last_table_idx >= 0:
+        proj_readme = root / rel_path / "README.md"
+        title = (root / rel_path).name
+        material = "PLA+"
+        if proj_readme.is_file():
+            text = proj_readme.read_text(encoding="utf-8")
+            if m_title := TITLE_RE.search(text):
+                title = m_title.group(1).strip()
+            if m_mat := PRIMARY_MATERIAL_RE.search(text):
+                material = m_mat.group(1).strip()
+        new_row = (
+            f"| [{title}]({rel_path}) "
+            f"| ![Status](https://img.shields.io/badge/Status-{name}-{color}) "
+            f"| Stage {stage_num} | Universal FDM | {material} |\n"
+        )
+        new_lines.insert(last_table_idx + 1, new_row)
+        updated = True
 
     if updated:
         root_readme.write_text("".join(new_lines), encoding="utf-8")

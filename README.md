@@ -91,6 +91,7 @@ _Managed via `make status` and `make set-status` (`scripts/repo_status.py`)._
 | [Ghostface Sphere](projects/decor/slasher-spheres/ghostface-ball) | ![Status](https://img.shields.io/badge/Status-Released-green) | Stage 4 | Universal FDM | PLA+ |
 | [Jason Voorhees Sphere](projects/decor/slasher-spheres/jason-ball) | ![Status](https://img.shields.io/badge/Status-Released-green) | Stage 4 | Universal FDM | PLA+ |
 | [Snap-Fit Buffalo Bills Emblem](projects/decor/snapfit-logos/bills) | ![Status](https://img.shields.io/badge/Status-Released-green) | Stage 4 | Universal FDM | PLA+ |
+| [Charging Wing Magnet](projects/decor/magnets/charging-wing-magnet) | ![Status](https://img.shields.io/badge/Status-Released-green) | Stage 4 | Universal FDM | PLA+ |
 | [Charging Wing Fidget Clicker](projects/decor/clickers/charging-wing-clicker) | ![Status](https://img.shields.io/badge/Status-Draft-yellow) | Stage 1 | Universal FDM | PLA+ |
 | [K2 SE Tool Kit Holder](projects/functional/printer-mods/k2-se-tool-holder) | ![Status](https://img.shields.io/badge/Status-Released-green) | Stage 4 | Creality K2 SE / K1 SE Enclosure | PETG / PLA+ |
 | [SnapNote 3x3 Stencil System](projects/functional/snapnote) | ![Status](https://img.shields.io/badge/Status-Draft-yellow) | Stage 1 | Universal FDM | PLA+ |

@@ -3,7 +3,7 @@
 ![Status](https://img.shields.io/badge/Status-Draft-yellow)
 ![Lifecycle](https://img.shields.io/badge/Lifecycle-Stage_1-yellow)
 
-> **Release Status:** Stage 1 (Draft) — CAD & STL export ready for test printing.
+> **Release Status:** Stage 1 (Draft) — Concept / WIP CAD.
 
 A 2-part multicolor mechanical switch fidget & keychain clicker adapted from the shared Charging Wing SVG artwork (`projects/helpers/assets/charging-wing/`). Features a flush 3-color cap (white, orange, green) and a base (standard or keychain variant) that houses a standard mechanical keyboard switch.
 
