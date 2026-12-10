@@ -60,7 +60,7 @@ guide_bore_clearance = 0.38;
 
 enable_keychain = true;
 // Keychain loop center at top edge of base
-keychain_pos = [-1.2, 33.45];
+keychain_pos = [2.0, 34.0];
 keychain_h = 4.0;
 keychain_hole_d = 4.0;
 keychain_wall = 2.5;
@@ -203,12 +203,12 @@ module base_body() {
     // Optional keychain attachment tab at top edge
     if (enable_keychain) {
       translate([keychain_pos.x, keychain_pos.y, 0])
-        rotate([0, 0, -90])
+        rotate([0, 0, 90])
           keychain_loop(
             hole_d = keychain_hole_d,
             wall = keychain_wall,
             thickness = keychain_h,
-            bridge_len = 5.5
+            bridge_len = 8.0
           );
     }
   }
