@@ -135,7 +135,7 @@ To keep the root directory clean as the collection grows, all models are sorted 
 
 - `/projects/decor/` — Trophies, display pieces, fan art, Slasher Spheres, and snap-fit emblems.
 - `/projects/functional/` — Brackets, organizers, TCG accessories, printer mods, and [SnapNote](projects/functional/snapnote/).
-- `/projects/helpers/` — Parametric helper modules and sub-assemblies (e.g., pokeball cores).
+- `/projects/helpers/` — Parametric helper modules, sub-assemblies (e.g., pokeball cores), and shared CAD assets (`assets/`).
 - `/projects/contests/` — Event-driven design submissions organized by platform and challenge.
 
 **Note on Collections & Contests:** Large series of related models are grouped into master sub-folders. For design competitions, each contest has a dedicated directory tracking prompt requirements, live submission URLs, and individual entry models.
@@ -144,8 +144,9 @@ Inside a typical project folder, you'll find:
 
 - `src/[model_name].scad` — The original, customizable OpenSCAD file.
 - `Makefile` — Project-level build script for automated STL compilation.
-- `models/` — Exported 3D meshes (often broken into individual parts for multi-color printing).
-- `assets/` — Visual renders, photography, and source vector files (`.svg`).
+- `models/` — Locally built `.stl` meshes (gitignored; generated via `make`).
+- `profiles/` — Pre-sliced `.3mf` slicer profiles (Creality / MakerWorld).
+- `assets/` — Visual renders, WebP photography, and source vector files (`.svg`).
 - `README.md` — Specific print settings, clearances, and assembly guides for that exact model.
 
 ## Remixes & Community
