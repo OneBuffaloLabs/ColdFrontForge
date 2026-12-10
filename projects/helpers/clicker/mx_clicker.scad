@@ -56,6 +56,47 @@ module mx_switch_socket_cutter(
 }
 
 // -----------------------------------------------------------------------------
+// mx_switch_pin_holes(...)
+// -----------------------------------------------------------------------------
+// Negative-space 5-pin MX / Kailh Box PCB-mount bottom pin relief holes
+// (center pole + 2 PCB alignment pegs + 2 metal contact pins) so switches with
+// long/bent metal pins or 5-pin housings seat flat without bottoming out.
+// Coordinate frame: Z = 0 is the top of the floor; holes extend downward (-Z)
+// by depth with +eps above Z = 0.
+//
+// Parameters:
+//   depth       = 4.0   Hole depth downward (-Z) (mm)
+//   center_d    = 4.2   Center stem pole hole diameter (mm)
+//   pcb_peg_d   = 1.9   5-pin PCB alignment peg hole diameter (mm)
+//   metal_pin_d = 1.7   Metal contact pin hole diameter (mm)
+//   eps         = 0.01  Manifold overlap epsilon (mm)
+//   $fn_pinhole = 24    Cylinder resolution
+module mx_switch_pin_holes(
+  depth = 4.0,
+  center_d = 4.2,
+  pcb_peg_d = 1.9,
+  metal_pin_d = 1.7,
+  eps = 0.01,
+  $fn_pinhole = 24
+) {
+  // Center stem pole
+  translate([0, 0, -depth])
+    cylinder(d=center_d, h=depth + eps, $fn=$fn_pinhole);
+
+  // 5-pin PCB alignment pegs (+-5.08 mm X)
+  for (sx = [-5.08, 5.08]) {
+    translate([sx, 0, -depth])
+      cylinder(d=pcb_peg_d, h=depth + eps, $fn=$fn_pinhole);
+  }
+
+  // Metal contact pins
+  for (pt = [[-3.81, 2.54], [2.54, 5.08]]) {
+    translate([pt[0], pt[1], -depth])
+      cylinder(d=metal_pin_d, h=depth + eps, $fn=$fn_pinhole);
+  }
+}
+
+// -----------------------------------------------------------------------------
 // mx_box_stem(...)
 // -----------------------------------------------------------------------------
 // Positive-geometry Kailh Box-compatible keycap stem post with (+) cross cutout.

@@ -21,6 +21,11 @@ MAGNETS_DIR           := projects/decor/magnets
 PROJECT_CHARGING_WING := $(MAGNETS_DIR)/charging-wing-magnet
 MAGNETS_ALL           := $(PROJECT_CHARGING_WING)
 
+# Clickers
+CLICKERS_DIR                  := projects/decor/clickers
+PROJECT_CHARGING_WING_CLICKER := $(CLICKERS_DIR)/charging-wing-clicker
+CLICKERS_ALL                  := $(PROJECT_CHARGING_WING_CLICKER)
+
 # Printer Mods
 PROJECT_K2_SE  := projects/functional/printer-mods/k2-se-tool-holder
 
@@ -48,7 +53,7 @@ VAULT_CACHE_DIR  ?= .vault-cache
 VAULT_SYNC_ITEMS ?= commercial/tcg/cold-snap-tag
 
 # All active projects across the workshop
-PROJECTS := $(SPHERES_ALL) $(LOGOS_ALL) $(MAGNETS_ALL) $(PROJECT_K2_SE) $(PROJECT_SNAPNOTE) $(TCG_ALL) $(PROJECT_FROST)
+PROJECTS := $(SPHERES_ALL) $(LOGOS_ALL) $(MAGNETS_ALL) $(CLICKERS_ALL) $(PROJECT_K2_SE) $(PROJECT_SNAPNOTE) $(TCG_ALL) $(PROJECT_FROST)
 PROJECTS_CLEAN := $(addsuffix _clean,$(PROJECTS))
 
 # CAD Source Files for Lint Verification
@@ -59,6 +64,7 @@ SCAD_SRCS := $(PROJECT_FROST)/src/frost-bite.scad \
              $(PROJECT_BILLS)/src/snapfit_bills.scad \
              $(PROJECT_TESTER)/src/clearance_tester.scad \
              $(PROJECT_CHARGING_WING)/src/charging-wing-magnet.scad \
+             $(PROJECT_CHARGING_WING_CLICKER)/src/charging-wing-clicker.scad \
              $(PROJECT_K2_SE)/src/k2-se-tool-holder.scad \
              $(PROJECT_K2_SE)/assets/cad/k2_se_test_plate.scad \
              $(PROJECT_SNAPNOTE)/src/snapnote.scad \
@@ -83,6 +89,7 @@ LINT_TARGETS := $(addprefix lint-,$(SCAD_SRCS))
         slasher-spheres spheres billy billy-ball ghostface ghostface-ball jason jason-ball \
         snapfit-logos logos bills tester clearance-tester \
         magnets charging-wing charging-wing-magnet \
+        clickers charging-wing-clicker \
         printer-mods k2-se tool-holder \
         snapnote \
         tcg caddy desk-caddy sorter wedge exhibit \
@@ -98,6 +105,7 @@ $(PROJECTS):
 slasher-spheres spheres: $(SPHERES_ALL)
 snapfit-logos logos:     $(LOGOS_ALL)
 magnets:                 $(MAGNETS_ALL)
+clickers:                $(CLICKERS_ALL)
 tcg:                     $(TCG_ALL)
 printer-mods:            $(PROJECT_K2_SE)
 contests:                $(PROJECT_FROST)
@@ -109,6 +117,7 @@ jason jason-ball:                  $(PROJECT_JASON)
 bills:                             $(PROJECT_BILLS)
 tester clearance-tester:           $(PROJECT_TESTER)
 charging-wing charging-wing-magnet: $(PROJECT_CHARGING_WING)
+charging-wing-clicker:              $(PROJECT_CHARGING_WING_CLICKER)
 k2-se tool-holder:                 $(PROJECT_K2_SE)
 snapnote:                          $(PROJECT_SNAPNOTE)
 caddy desk-caddy:                  $(PROJECT_CADDY)
