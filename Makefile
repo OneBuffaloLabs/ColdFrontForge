@@ -40,6 +40,7 @@ PROJECT_FROST   := projects/contests/creality-cloud/bottle-can-opener/entry-1-fr
 
 # Helpers
 PROJECT_HELPERS := projects/helpers/pokeball
+PROJECT_CLICKER_HELPER := projects/helpers/clicker
 
 # Vault Cache Synchronization (Configurable list of items from private Vault)
 VAULT_DIR        ?= ../ColdFrontForge-Vault
@@ -74,7 +75,8 @@ SCAD_SRCS := $(PROJECT_FROST)/src/frost-bite.scad \
              $(PROJECT_WEDGE)/src/cold-snap-wedge.scad \
              $(PROJECT_EXHIBIT)/src/cold-snap-exhibit.scad \
              $(PROJECT_HELPERS)/core.scad \
-             $(PROJECT_HELPERS)/filler.scad
+             $(PROJECT_HELPERS)/filler.scad \
+             $(PROJECT_CLICKER_HELPER)/mx_clicker.scad
 LINT_TARGETS := $(addprefix lint-,$(SCAD_SRCS))
 
 .PHONY: all clean lint check status set-status set-stage sync-vault optimize-media help $(PROJECTS) $(PROJECTS_CLEAN) $(LINT_TARGETS) \

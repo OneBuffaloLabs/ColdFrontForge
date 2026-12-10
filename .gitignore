@@ -18,6 +18,7 @@ desktop.ini
 AGENTS.md
 .obl/
 .vault-cache/
+tmp/
 
 # Environment & API Credentials
 .env
