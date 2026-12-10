@@ -59,8 +59,8 @@ dual_lower_pos = [-0.5, -14.0];
 single_center_pos = [-0.5, -6.0];
 
 /* [Internal Constants] */
-wing_svg = "../../../../helpers/charging-wing/assets/wing_body.svg";
-celery_svg = "../../../../helpers/charging-wing/assets/celery_streak.svg";
+wing_svg = "../../../../helpers/assets/charging-wing/wing_body.svg";
+celery_svg = "../../../../helpers/assets/charging-wing/celery_streak.svg";
 svg_ref_width = 31.951;
 svg_ref_height = 75.0;
 scale_factor = target_height / svg_ref_height;
