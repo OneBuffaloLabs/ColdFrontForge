@@ -24,7 +24,7 @@ A brief, 1-2 sentence description of what this model is, what problem it solves,
 
 ## 📥 Download & Print Profiles
 
-Pre-sliced `.3mf` project files and individual `.stl` files are organized in the [`models/`](./models/) directory:
+Pre-sliced `.3mf` slicer profiles are tracked in [`profiles/`](./profiles/), while individual `.stl` meshes are built locally into [`models/`](./models/) (gitignored) via `make`:
 
 - **Single Color:** [`models/single/`](./models/single/) — Standard debossed single-material version.
 - **Multi-Color Flush:** [`models/multi-color-flush/`](./models/multi-color-flush/) — Inlaid flat two-tone surface profile.

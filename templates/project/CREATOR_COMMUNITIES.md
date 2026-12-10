@@ -29,7 +29,7 @@ Publishing metadata and platform inputs for [Model Name]. Use `LISTING.md` for d
 ## Printables
 
 - **Category:** [e.g., Household > Other House Equipment / Magnets | Hobby & Makers > Board Games]
-- **Files:** Attach `.3mf` print files as primary, individual `.stl` files in Model Files (`models/v1/`). Do not upload `.scad` (source lives on the ColdFrontForge GitHub repo).
+- **Files:** Attach `.3mf` print profiles from `profiles/` as primary, and individual `.stl` meshes built into `models/` (e.g., `models/v1/`). Do not upload `.scad` (source lives on the ColdFrontForge GitHub repo).
 
 ---
 

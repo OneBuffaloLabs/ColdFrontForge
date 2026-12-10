@@ -15,7 +15,7 @@ A multi-part, support-free display sphere merging classic creature-catching geom
 
 ## 📥 Download & Print Profiles
 
-Pre-configured print files and component meshes are organized in the [`models/`](./models/) directory:
+Pre-configured `.3mf` print profiles are tracked in [`profiles/`](./profiles/), and component `.stl` meshes are built locally into [`models/`](./models/):
 
 - **Shell Components:**
   - `models/billy-ball-top.stl` — White upper hemisphere with orbital sockets and cheek spiral recesses.

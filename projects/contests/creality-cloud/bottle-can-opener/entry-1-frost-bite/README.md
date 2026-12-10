@@ -23,7 +23,7 @@ This model was designed and submitted as part of the **[Creality Cloud Bottle & 
 
 ## 📥 Download & Print Profiles
 
-Pre-configured `.3mf` production project files and individual `.stl` files are organized in the [`models/`](./models/) directory:
+Pre-configured `.3mf` production profiles are tracked in [`profiles/`](./profiles/), and individual `.stl` meshes are built locally into [`models/`](./models/):
 
 - **Single Color:** [`models/single/`](./models/single/) — Debossed snowflake emblem, zero color swaps required.
 - **Multi-Color Flush:** [`models/multi-color-flush/`](./models/multi-color-flush/) — Completely flat top surface with inlaid two-tone snowflake.

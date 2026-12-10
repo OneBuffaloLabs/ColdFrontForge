@@ -19,7 +19,7 @@ Publishing metadata and site configurations for Snap-Fit Buffalo Bills Emblem. U
 - **Recommended Additional Tags:**
   `coldfrontforge`, `desk decor`, `wall art`, `multicolor`, `decor`, `home decor`, `football`, `3d printing`, `sign`
 - **Model Files Uploaded:**
-  - `models/v2/snapfit-bills.3mf` (Multi-plate production profile)
+  - `profiles/snapfit-bills.3mf` (Multi-plate production profile)
   - `models/v2/snapfit-bills-base-white.stl`
   - `models/v2/snapfit-bills-insert-blue.stl`
   - `models/v2/snapfit-bills-insert-red.stl`

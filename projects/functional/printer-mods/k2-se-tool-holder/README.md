@@ -19,9 +19,10 @@ Live Model Page: [Creality Cloud](https://www.crealitycloud.com/model-detail/cre
 
 - `assets/cad/` — Parametric test plate utility script (`k2-se-test-plate.scad`).
 - `assets/media/` — High-resolution installation photos and renders.
-- `models/` — Exported print-ready STLs and production 3MF project profiles:
-  - `models/tool-holder/` — Main rack mesh and production profile.
+- `models/` — Locally built print-ready STLs (gitignored):
+  - `models/tool-holder/` — Main rack mesh.
   - `models/test-plate/` — Calibration plate for hole spacing checks.
+- `profiles/` — Tracked production `.3mf` slicer profiles (`k2_se_tool_holder.3mf`).
 - `src/k2-se-tool-holder.scad` — Core parametric OpenSCAD source file.
 - `README.md` — Technical documentation and hardware guide.
 - `LISTING.md` — Platform-agnostic listing copy for creator communities.

@@ -18,18 +18,19 @@ Use this folder architecture across all 3D printing and parametric CAD projects:
 │       └── renders/             # Slicer screenshots or OpenSCAD preview renders
 │           ├── hero.png
 │           └── hero-side.png
-├── models/
+├── models/                      # Local gitignored STL build outputs (generated via `make`)
 │   ├── single/                  # Standard single-extruder / single-material meshes
-│   │   ├── [project-slug]-single.stl
-│   │   └── [project-slug]-single.3mf
-│   ├── multi-color-flush/       # Flush / Inlaid two-tone components & slicer projects
+│   │   └── [project-slug]-single.stl
+│   ├── multi-color-flush/       # Flush / Inlaid two-tone component meshes
 │   │   ├── [project-slug]-flush-body.stl
-│   │   ├── [project-slug]-flush-insert.stl
-│   │   └── [project-slug]-flush.3mf
-│   └── multi-color-embossed/    # Raised / Embossed tactile variants & slicer projects
+│   │   └── [project-slug]-flush-insert.stl
+│   └── multi-color-embossed/    # Raised / Embossed tactile component meshes
 │       ├── [project-slug]-embossed-body.stl
-│       ├── [project-slug]-embossed-insert.stl
-│       └── [project-slug]-embossed.3mf
+│       └── [project-slug]-embossed-insert.stl
+├── profiles/                    # Tracked pre-sliced .3mf slicer profiles (Creality / MakerWorld)
+│   ├── [project-slug]-single.3mf
+│   ├── [project-slug]-flush.3mf
+│   └── [project-slug]-embossed.3mf
 ├── src/
 │   └── [project-slug].scad      # Primary parametric OpenSCAD source code
 ├── CREATOR_COMMUNITIES.md       # Target platform upload tracking and URLs

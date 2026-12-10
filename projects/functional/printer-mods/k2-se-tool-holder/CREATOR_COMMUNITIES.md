@@ -17,9 +17,9 @@ Publishing metadata and site configurations for K2 SE Tool Kit Holder. Use `LIST
 - **Active Tags (20/20):**
   `toolholder`, `1bfloprints`, `no glue`, `k2 se`, `one buffalo prints`, `organizer`, `creality k2`, `3d printing`, `parametric`, `printer accessory`, `k2se`, `enclosure`, `k1 se`, `k1se`, `toolkit`, `tool rack`, `printer mod`, `creality k2 se`, `functional print`, `coldfrontforge`
 - **Model Files Uploaded:**
-  - `models/tool-holder/k2-se-tool-holder.3mf` (Primary production profile)
-  - `models/tool-holder/k2-se-tool-holder.stl` (Full model mesh)
-  - `models/test-plate/k2-se-test-plate.stl` (Hole spacing calibration test)
+  - `profiles/k2_se_tool_holder.3mf` (Primary production profile)
+  - `models/tool-holder/k2_se_tool_holder.stl` (Full model mesh)
+  - `models/test-plate/k2_se_test_plate.stl` (Hole spacing calibration test)
 - **Print Settings Name:** `0.20mm Functional Solid (Arachne / 4 Walls)`
 - **Print Settings Description:**
   - Material: PETG (recommended) or PLA
