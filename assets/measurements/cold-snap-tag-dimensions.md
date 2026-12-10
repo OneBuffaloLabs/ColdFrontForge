@@ -32,7 +32,7 @@ Official mechanical dimensions, tolerances, and hardware specifications for the 
 * **Vertical Margin (Standard 22mm):** **8.50 mm** to tag top and bottom edges.
 * **Vertical Margin (Rx 42mm):** **18.50 mm** to tag top and bottom edges.
 * **Tag Bore Depth:** **2.00 mm** (leaves 0.80 mm / 4 solid layers of top skin).
-* **Entry Chamfer:** **0.35 mm × 45°** self-centering funnel and glue well.
+* **Entry Chamfer:** **0.00 mm × 45°** self-centering funnel and glue well.
 
 ---
 
@@ -89,7 +89,7 @@ TAG_CRUSH_OUTER_D        = 5.30; // Outer relief cavity diameter (5.30 mm)
 TAG_CRUSH_TIP_D          = 4.85; // 3-rib inscribed grip diameter (4.85 mm)
 TAG_CRUSH_RIB_W          = 0.80; // Triangular rib base width
 TAG_MAG_BORE_DEPTH       = 2.00; // Blind bore into tag underside
-TAG_MAG_CHAMFER          = 0.35; // 45-degree lead-in funnel
+TAG_MAG_CHAMFER          = 0.00; // 45-degree lead-in funnel
 
 // Mating Receptacle Pocket Specs
 TAG_POCKET_CLEARANCE     = 0.25; // Per side

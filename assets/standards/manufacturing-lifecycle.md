@@ -48,7 +48,7 @@ Advancing a product from one stage to the next requires satisfying all checklist
 
 ### Gate 3: Progression to Production Ready
 - [ ] Full 1:1 first article printed and fully assembled with production hardware.
-- [ ] Sliced production `.3mf` plate committed under `models/production/` with locked layer heights and print times.
+- [ ] Sliced production `.3mf` plate committed under `profiles/` with locked layer heights and print times.
 - [ ] Dual-color filament swaps or text layer height modifiers verified in slicer preview.
 - [ ] Packaging container & shipping box size verified (e.g. Bubble Mailer #00, 6x4x2 in box).
 - [ ] Commercial specs finalized: Internal SKU, weight (g), print duration, and storefront copy.
