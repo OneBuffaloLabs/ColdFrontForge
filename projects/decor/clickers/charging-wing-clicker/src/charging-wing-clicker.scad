@@ -9,9 +9,11 @@
 use <../../../../helpers/clicker/mx_clicker.scad>
 
 /* [Preview / Rendering] */
-render_mode = "all"; // [all, cap, cap_white, cap_orange, cap_green, base]
+render_mode = "all"; // [all, exploded, cap, cap_white, cap_orange, cap_green, base, base_keychain]
 // Orientation in XY plane (horizontal aligns long axis with X)
 display_orientation = "horizontal"; // [horizontal, vertical]
+// Extra Z separation between shroud top and cap in "exploded" view (mm)
+exploded_gap = 18.0;
 $fn = $preview ? 32 : 96;
 
 /* [Core Dimensions] */
@@ -58,7 +60,7 @@ guide_pin_d = 3.0;
 guide_pin_h = 5.5;
 guide_bore_clearance = 0.38;
 
-enable_keychain = true;
+enable_keychain = false;
 // Keychain loop center at top edge of base
 keychain_pos = [2.0, 34.0];
 keychain_h = 4.0;
@@ -164,7 +166,7 @@ module cap_green_body() {
 // Bottom Base Module (Hollowish Shrouded Shell)
 // =============================================================================
 
-module base_body() {
+module base_body(with_keychain = enable_keychain) {
   union() {
     difference() {
       // Full outer shell from Z = 0 to Z = base_floor_h + shroud_h
@@ -201,7 +203,7 @@ module base_body() {
     }
 
     // Optional keychain attachment tab at top edge
-    if (enable_keychain) {
+    if (with_keychain) {
       translate([keychain_pos.x, keychain_pos.y, 0])
         rotate([0, 0, 90])
           keychain_loop(
@@ -221,11 +223,15 @@ module base_body() {
 orient_z = (display_orientation == "horizontal") ? 90 : 0;
 
 rotate([0, 0, orient_z]) {
-  if (render_mode == "all") {
+  if (render_mode == "all" || render_mode == "exploded") {
+    cap_z = (render_mode == "exploded")
+      ? (base_floor_h + shroud_h + exploded_gap + stem_h + cap_t)
+      : (base_floor_h + cap_preview_z + cap_t);
+
     color("White")
       base_body();
-    // Flip cap right-side up in assembly view so artwork faces up inside shroud
-    translate([0, 0, base_floor_h + cap_preview_z + cap_t])
+    // Flip cap right-side up in assembly/exploded view so artwork faces up
+    translate([0, 0, cap_z])
       mirror([0, 0, 1]) {
         color("White")
           cap_white_body(with_inlay_cutout = true);
@@ -243,6 +249,8 @@ rotate([0, 0, orient_z]) {
   } else if (render_mode == "cap_green") {
     cap_green_body();
   } else if (render_mode == "base") {
-    base_body();
+    base_body(with_keychain = enable_keychain);
+  } else if (render_mode == "base_keychain") {
+    base_body(with_keychain = true);
   }
 }
