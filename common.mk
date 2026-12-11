@@ -79,14 +79,18 @@ else
             echo "none"; \
         fi))
 
-    # OpenSCAD Binary Auto-Detection (CLI vs. Flatpak)
+    # OpenSCAD Binary Auto-Detection (Nightly Flatpak / CLI vs. Stable)
     OPENSCAD ?= $(strip $(shell \
-        if command -v openscad >/dev/null 2>&1; then \
+        if command -v openscad-nightly >/dev/null 2>&1; then \
+            echo "openscad-nightly"; \
+        elif command -v flatpak >/dev/null 2>&1 && flatpak info --user org.openscad.OpenSCAD >/dev/null 2>&1; then \
+            echo "flatpak run --user org.openscad.OpenSCAD"; \
+        elif command -v flatpak >/dev/null 2>&1 && flatpak info org.openscad.OpenSCAD.Devel >/dev/null 2>&1; then \
+            echo "flatpak run org.openscad.OpenSCAD.Devel"; \
+        elif command -v openscad >/dev/null 2>&1; then \
             echo "openscad"; \
         elif command -v flatpak >/dev/null 2>&1 && flatpak info org.openscad.OpenSCAD >/dev/null 2>&1; then \
             echo "flatpak run org.openscad.OpenSCAD"; \
-        elif command -v flatpak >/dev/null 2>&1 && flatpak info org.openscad.OpenSCAD.Devel >/dev/null 2>&1; then \
-            echo "flatpak run org.openscad.OpenSCAD.Devel"; \
         else \
             echo "none"; \
         fi))

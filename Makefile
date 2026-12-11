@@ -44,8 +44,9 @@ TCG_ALL        := $(PROJECT_CADDY) $(PROJECT_SORTER) $(PROJECT_WEDGE) $(PROJECT_
 PROJECT_FROST   := projects/contests/creality-cloud/bottle-can-opener/entry-1-frost-bite
 
 # Helpers
-PROJECT_HELPERS := projects/helpers/pokeball
+PROJECT_HELPERS        := projects/helpers/pokeball
 PROJECT_CLICKER_HELPER := projects/helpers/clicker
+HELPERS_ALL            := $(PROJECT_CLICKER_HELPER)
 
 # Vault Cache Synchronization (Configurable list of items from private Vault)
 VAULT_DIR        ?= ../ColdFrontForge-Vault
@@ -94,11 +95,12 @@ LINT_TARGETS := $(addprefix lint-,$(SCAD_SRCS))
         printer-mods k2-se tool-holder \
         snapnote \
         tcg caddy desk-caddy sorter wedge exhibit \
-        contests frost-bite
+        contests frost-bite \
+        helpers clicker-jig $(HELPERS_ALL)
 
 all: $(PROJECTS)
 
-$(PROJECTS):
+$(PROJECTS) $(HELPERS_ALL):
 	@echo ">>> Building $@..."
 	$(MAKE) -C $@
 
@@ -110,6 +112,7 @@ clickers:                $(CLICKERS_ALL)
 tcg:                     $(TCG_ALL)
 printer-mods:            $(PROJECT_K2_SE)
 contests:                $(PROJECT_FROST)
+helpers:                 $(HELPERS_ALL)
 
 # Individual Project Shortcuts
 billy billy-ball:                  $(PROJECT_BILLY)
@@ -126,6 +129,7 @@ sorter:                            $(PROJECT_SORTER)
 wedge:                             $(PROJECT_WEDGE)
 exhibit:                           $(PROJECT_EXHIBIT)
 frost-bite:                        $(PROJECT_FROST)
+clicker-jig:                       $(PROJECT_CLICKER_HELPER)
 
 clean: $(PROJECTS_CLEAN)
 
@@ -180,6 +184,7 @@ help:
 	$(info   make printer-mods                      Build 3D printer hardware upgrades)
 	$(info   make tcg                               Build all TCG organization accessories)
 	$(info   make contests                          Build contest entry models)
+	$(info   make helpers                           Build helper test jigs)
 	$(info )
 	$(info Individual Project Targets:)
 	$(info   make billy                             Billy the Puppet Slasher Sphere)
@@ -194,4 +199,5 @@ help:
 	$(info   make wedge                             Cold Snap Wedge Card Dividers)
 	$(info   make exhibit                           Cold Snap Exhibit Pedestal & Easel)
 	$(info   make frost-bite                        Frost-Bite Bottle & Can Opener)
+	$(info   make clicker-jig                       MX Clicker Fit & Tolerance Test Jig)
 	@cd .
