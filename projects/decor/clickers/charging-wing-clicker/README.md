@@ -1,4 +1,4 @@
-# Charging Wing Fidget Clicker / Charging Wing Keychain Clicker
+# Charging Wing Clicker / Charging Wing Keychain Clicker
 
 ![Status](https://img.shields.io/badge/Status-Draft-yellow)
 ![Lifecycle](https://img.shields.io/badge/Lifecycle-Stage_1-yellow)
@@ -37,11 +37,12 @@ Pre-sliced `.3mf` slicer profiles are tracked in [`profiles/`](./profiles/), whi
 - **Infill:** `15%–20%` Gyroid
 - **Supports:** None required
 - **Brim:** None required on clean PEI
+- **Fuzzy Skin *(Optional for Base)*:** `Contour` mode, `0.25 mm` point distance, `0.12 mm` thickness (first layer unchecked) — hides vertical wall layer lines while keeping the inner shroud wall and switch socket smooth
 
 ### Multi-Color Print Profiles (CFS / AMS)
 
-- **Orientation:** Print the cap **face-down** (`Z = 0` on the bed) and the base upright.
-- **Multi-Part Import:** Load `cap-white`, `cap-orange`, and `cap-green` together as a single multi-part object and assign White, Orange, and Green filaments.
+- **Orientation:** Print the cap **face-down** (`Z = 0` on the bed — STLs are already exported face-down; do not flip) and the base upright.
+- **Multi-Part Import:** Load `cap-white`, `cap-orange`, and `cap-green` together, click **Yes** when prompted to load as a single object with multiple parts, and assign White, Orange, and Green filaments.
 - **Prime Tower:** Enabled (Width: `35 mm`, Brim: `5 mm`)
 - **Sparse Layers:** Enable "No sparse layers (beta)" to reduce prime tower waste on single-color layers
 - **Top Surface Pattern:** `Monotonic` or `Monotonic Line`

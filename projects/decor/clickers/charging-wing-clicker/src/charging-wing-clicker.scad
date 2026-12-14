@@ -252,10 +252,11 @@ rotate([0, 0, orient_z]) {
       : (base_floor_h + cap_preview_z + cap_t);
 
     color("White")
-      base_body();
-    // Flip cap right-side up in assembly/exploded view so artwork faces up
+      mirror([0, 1, 0])
+        base_body();
+    // Flip cap right-side up in assembly/exploded view (real-world 180 deg X-rotation)
     translate([0, 0, cap_z])
-      mirror([0, 0, 1]) {
+      rotate([180, 0, 0]) {
         color("White")
           cap_white_body(with_inlay_cutout = true);
         color("OrangeRed")
@@ -272,8 +273,10 @@ rotate([0, 0, orient_z]) {
   } else if (render_mode == "cap_green") {
     cap_green_body();
   } else if (render_mode == "base") {
-    base_body(with_keychain = enable_keychain);
+    mirror([0, 1, 0])
+      base_body(with_keychain = enable_keychain);
   } else if (render_mode == "base_keychain") {
-    base_body(with_keychain = true);
+    mirror([0, 1, 0])
+      base_body(with_keychain = true);
   }
 }
