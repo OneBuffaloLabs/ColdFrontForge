@@ -252,31 +252,33 @@ rotate([0, 0, orient_z]) {
       : (base_floor_h + cap_preview_z + cap_t);
 
     color("White")
-      mirror([0, 1, 0])
-        base_body();
-    // Flip cap right-side up in assembly/exploded view (real-world 180 deg X-rotation)
+      base_body();
+    // Flip pre-mirrored face-down cap right-side up (real-world 180 deg X-rotation)
     translate([0, 0, cap_z])
-      rotate([180, 0, 0]) {
-        color("White")
-          cap_white_body(with_inlay_cutout = true);
-        color("OrangeRed")
-          cap_orange_body();
-        color("ForestGreen")
-          cap_green_body();
-      }
+      rotate([180, 0, 0])
+        mirror([0, 1, 0]) {
+          color("White")
+            cap_white_body(with_inlay_cutout = true);
+          color("OrangeRed")
+            cap_orange_body();
+          color("ForestGreen")
+            cap_green_body();
+        }
   } else if (render_mode == "cap") {
-    cap_white_body(with_inlay_cutout = false);
+    mirror([0, 1, 0])
+      cap_white_body(with_inlay_cutout = false);
   } else if (render_mode == "cap_white") {
-    cap_white_body(with_inlay_cutout = true);
+    mirror([0, 1, 0])
+      cap_white_body(with_inlay_cutout = true);
   } else if (render_mode == "cap_orange") {
-    cap_orange_body();
+    mirror([0, 1, 0])
+      cap_orange_body();
   } else if (render_mode == "cap_green") {
-    cap_green_body();
+    mirror([0, 1, 0])
+      cap_green_body();
   } else if (render_mode == "base") {
-    mirror([0, 1, 0])
-      base_body(with_keychain = enable_keychain);
+    base_body(with_keychain = enable_keychain);
   } else if (render_mode == "base_keychain") {
-    mirror([0, 1, 0])
-      base_body(with_keychain = true);
+    base_body(with_keychain = true);
   }
 }
