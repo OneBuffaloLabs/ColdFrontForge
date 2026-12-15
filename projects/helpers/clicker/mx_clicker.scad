@@ -43,10 +43,22 @@ module mx_switch_socket_cutter(
       cube([open_w, open_w, ledge_t + eps * 2]);
 
     // Optional snap-clip undercut relief immediately below the retention ledge
+    // Uses a 45 deg top taper from clip_relief_w to open_w so the ledge prints without mid-air overhangs
     if (clip_relief_w > open_w && clip_relief_h > 0) {
       relief_h = min(clip_relief_h, cavity_depth);
-      translate([-clip_relief_w / 2, -clip_relief_w / 2, -(ledge_t + relief_h)])
-        cube([clip_relief_w, clip_relief_w, relief_h + eps]);
+      taper_h = min(relief_h, (clip_relief_w - open_w) / 2);
+
+      if (relief_h > taper_h) {
+        translate([-clip_relief_w / 2, -clip_relief_w / 2, -(ledge_t + relief_h)])
+          cube([clip_relief_w, clip_relief_w, relief_h - taper_h + eps]);
+      }
+
+      hull() {
+        translate([-clip_relief_w / 2, -clip_relief_w / 2, -(ledge_t + taper_h)])
+          cube([clip_relief_w, clip_relief_w, eps]);
+        translate([-open_w / 2, -open_w / 2, -ledge_t])
+          cube([open_w, open_w, eps]);
+      }
     }
 
     // Full internal cavity below ledge for bottom housing, center pole, and metal pins
