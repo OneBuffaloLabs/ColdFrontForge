@@ -9,7 +9,7 @@ A 3D-printed card stopper and row divider designed for multi-row corrugated bulk
 
 <!-- markdownlint-disable MD033 -->
 <p align="center">
-    <img src="images/hero-dual.png" alt="Cold Snap Wedge" width="600">
+    <img src="assets/media/photos/hero.webp" alt="Cold Snap Wedge" width="600">
 </p>
 <!-- markdownlint-enable MD033 -->
 
