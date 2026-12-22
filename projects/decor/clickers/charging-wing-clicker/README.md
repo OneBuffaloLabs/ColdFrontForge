@@ -9,7 +9,7 @@ A 2-part multicolor mechanical switch fidget & keychain clicker adapted from the
 
 <!-- markdownlint-disable MD033 -->
 <p align="center">
-    <img src="assets/media/photos/front-1.webp" alt="Charging Wing Fidget Clicker Hero" width="600">
+    <img src="assets/media/photos/hero.webp" alt="Charging Wing Fidget Clicker Hero" width="600">
 </p>
 <!-- markdownlint-enable MD033 -->
 
