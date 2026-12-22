@@ -9,7 +9,7 @@ A multi-part, support-free display sphere merging classic creature-catching geom
 
 <!-- markdownlint-disable MD033 -->
 <p align="center">
-    <img src="assets/media/renders/billy-ball-hero.png" alt="Billy the Puppet Sphere Hero" width="600">
+    <img src="assets/media/renders/billy-pokeball-hero.png" alt="Billy the Puppet Sphere Hero" width="600">
 </p>
 <!-- markdownlint-enable MD033 -->
 
