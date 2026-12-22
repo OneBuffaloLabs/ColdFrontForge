@@ -15,9 +15,11 @@ Use this folder architecture across all 3D printing and parametric CAD projects:
 │   └── media/                   # Visual presentation and documentation
 │       ├── photos/              # Real-world physical prints, finishes, EDC shots
 │       │   └── hero.jpg
-│       └── renders/             # Slicer screenshots or OpenSCAD preview renders
-│           ├── hero.png
-│           └── hero-side.png
+│       ├── renders/             # Slicer screenshots or OpenSCAD preview renders
+│       │   ├── hero.png
+│       │   └── hero-side.png
+│       └── videos/              # Optional: short demo, assembly, or action clips
+│           └── demo.mp4
 ├── models/                      # Local gitignored STL build outputs (generated via `make`)
 │   ├── single/                  # Standard single-extruder / single-material meshes
 │   │   └── [project-slug]-single.stl
