@@ -19,14 +19,6 @@ HARDWARE & ASSEMBLY
 • Keyring (optional): 1x small split ring or lanyard if printing the keychain base.
 • Assembly: Let the prints cool completely on the build plate first. Snap the mechanical switch straight down into the base pocket until the side clips lock in, then press the top cap straight onto the switch stem.
 
-RECOMMENDED PRINT SETTINGS
-
-• Orientation: Print the cap face-down and the base upright (no supports needed).
-• Material: PLA or PLA+.
-• Layer Height: 0.20 mm.
-• Walls: 3 perimeters (Arachne wall generator recommended).
-• Infill: 15% to 20% Gyroid.
-
 MULTI-COLOR NOTES (AMS / CFS)
 
 • Load all three cap STLs together as a single object with multiple parts and assign White, Orange, and Green filaments.

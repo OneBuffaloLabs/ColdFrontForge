@@ -1,15 +1,15 @@
 # Charging Wing Clicker / Charging Wing Keychain Clicker
 
-![Status](https://img.shields.io/badge/Status-Draft-yellow)
-![Lifecycle](https://img.shields.io/badge/Lifecycle-Stage_1-yellow)
+![Status](https://img.shields.io/badge/Status-Released-green)
+![Lifecycle](https://img.shields.io/badge/Lifecycle-Stage_4-green)
 
-> **Release Status:** Stage 1 (Draft) — Concept / WIP CAD.
+> **Release Status:** Stage 4 (Released) — Verified & ready for community printing.
 
 A 2-part multicolor mechanical switch fidget & keychain clicker adapted from the shared Charging Wing SVG artwork (`projects/helpers/assets/charging-wing/`). Features a flush 3-color cap (white, orange, green) and a base (standard or keychain variant) that houses a standard mechanical keyboard switch.
 
 <!-- markdownlint-disable MD033 -->
 <p align="center">
-    <img src="assets/media/renders/hero.png" alt="Charging Wing Fidget Clicker Hero" width="600">
+    <img src="assets/media/photos/front-1.webp" alt="Charging Wing Fidget Clicker Hero" width="600">
 </p>
 <!-- markdownlint-enable MD033 -->
 
@@ -24,6 +24,12 @@ Pre-sliced `.3mf` slicer profiles are tracked in [`profiles/`](./profiles/), whi
 - **Base Variants:**
   - `models/v1/charging-wing-clicker-base.stl` — Desk fidget base (no keychain)
   - `models/v1/charging-wing-clicker-base-keychain.stl` — Keychain base (`4.0 mm` keyring tab)
+
+### Community Downloads
+
+- [MakerWorld](https://makerworld.com/en/models/3886286-charging-wing-fidget-clicker)
+- [Printables](https://www.printables.com/model/1971280-charging-wing-fidget-clicker)
+- [Creality Cloud](https://www.crealitycloud.com/model-detail/charging-wing-fidget-clicker)
 
 ## 🖨️ Recommended Print Settings
 

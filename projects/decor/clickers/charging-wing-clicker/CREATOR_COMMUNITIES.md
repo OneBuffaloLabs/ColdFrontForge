@@ -12,7 +12,8 @@ Publishing metadata and platform inputs for Charging Wing Fidget Clicker / Charg
 
 ## MakerWorld
 
-- **Categories:** Toys & Games > Fidgets & Stress Relievers | Accessories > Keychains
+- **Categories:** Toys & Games > Other Toys & Games
+- **URL:** https://makerworld.com/en/models/3886286-charging-wing-fidget-clicker
 - **Profiles / Plates:**
   - Flush 3-Color Cap + Standard Base: 180×180+ bed
   - Flush 3-Color Cap + Keychain Base: 180×180+ bed
@@ -22,14 +23,16 @@ Publishing metadata and platform inputs for Charging Wing Fidget Clicker / Charg
 
 ## Printables
 
-- **Category:** Toys & Games > Fidget Toys
+- **Category:** Toys & Games > Other Toys & Games
+- **URL:** https://www.printables.com/model/1971280-charging-wing-fidget-clicker
 - **Files:** Attach `.3mf` print profiles from `profiles/` as primary, and individual `.stl` meshes built into `models/v1/`. Do not upload `.scad` (source lives on the ColdFrontForge GitHub repo).
 
 ---
 
 ## Creality Cloud
 
-- **Category:** Toys & Games > Fidgets & Stress Relievers
+- **Category:** Toys & Games > Other
+- **URL:** https://www.crealitycloud.com/model-detail/charging-wing-fidget-clicker
 - **Model Files:** Upload `.stl` and `.3mf` packages only (source lives on the ColdFrontForge GitHub repo).
 - **Print Settings Name (≤60 chars):** `CFS 3-Color Flush Cap & Base (0.20mm, Arachne)`
 - **Print Setting Description:** `Tested on Creality K2 SE (works on any 180×180+ printer). Print cap face-down and base upright with no supports.`
