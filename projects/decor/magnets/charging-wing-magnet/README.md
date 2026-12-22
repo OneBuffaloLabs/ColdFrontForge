@@ -7,6 +7,12 @@
 
 A 3-part, glue-optional friction-fit fridge magnet inspired by Buffalo's iconic wing-and-celery combo and classic Bills-style stripe silhouette—engineered for crisp multi-color printing on any single-extruder printer without an AMS/MMU.
 
+<!-- markdownlint-disable MD033 -->
+<p align="center">
+    <img src="assets/media/photos/hero.webp" alt="Charging Wing Magnet Hero" width="600">
+</p>
+<!-- markdownlint-enable MD033 -->
+
 ## 📥 Model Files
 
 Pre-configured `.3mf` print profiles are tracked in [`profiles/`](./profiles/), and component `.stl` meshes are built locally into `models/v1/` via `make charging-wing-magnet`:
