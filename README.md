@@ -100,6 +100,7 @@ _Managed via `make status` and `make set-status` (`scripts/repo_status.py`)._
 | [Cold Snap Wedge](projects/functional/tcg/cold-snap-wedge) | ![Status](https://img.shields.io/badge/Status-Released-green) | Stage 4 | Universal FDM | PLA+ |
 | [Cold Snap Exhibit](projects/functional/tcg/cold-snap-exhibit) | ![Status](https://img.shields.io/badge/Status-Testing-orange) | Stage 2 | Universal FDM | PLA+ |
 | [Cold Snap Cartridge](projects/functional/tcg/cold-snap-cartridge) | ![Status](https://img.shields.io/badge/Status-Draft-yellow) | Stage 1 | Universal FDM (Base & Pro) | PLA+ |
+| [Cold Snap Stand](projects/functional/tcg/cold-snap-stand) | ![Status](https://img.shields.io/badge/Status-Draft-yellow) | Stage 1 | Universal FDM (3 Sizes) | PLA+ |
 | [Frost Bite Can Tab Opener](projects/contests/creality-cloud/bottle-can-opener/entry-1-frost-bite) | ![Status](https://img.shields.io/badge/Status-Released-green) | Stage 4 | Universal FDM | PETG / PLA+ |
 
 ---
