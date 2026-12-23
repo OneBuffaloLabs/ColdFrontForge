@@ -2,12 +2,14 @@
 
 Show off your toploaded cards with a retro handheld cartridge-inspired magnetic display frame. Designed to hold standard 35pt toploaders in a clean two-piece clamshell, it skips clips and screws in favor of a tight magnetic closure so you can swap cards anytime.
 
-Both halves print flat in a single color of your choice with no supports required. The recessed oval header at the top is intentionally left blank for a clean nostalgic look or your own custom sticker label.
+Both halves print flat in a single color of your choice with no supports required. Three top faceplate options are included so you can pick the retro CARD ROM pill, the COLD SNAP pill, or a blank recessed pill for your own custom sticker label.
 
 WHAT'S INCLUDED
 
 • Cold Snap Cartridge bottom housing STL
-• Cold Snap Cartridge top faceplate STL
+• Cold Snap Cartridge top faceplate STL (CARD ROM pill)
+• Cold Snap Cartridge top faceplate STL (COLD SNAP pill)
+• Cold Snap Cartridge top faceplate STL (Blank pill)
 • Note: If you want to check out the OpenSCAD code or make your own tweaks, you can find the source file on our ColdFrontForge GitHub repo.
 
 HARDWARE & ASSEMBLY

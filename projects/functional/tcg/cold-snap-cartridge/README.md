@@ -5,7 +5,7 @@
 
 > **Release Status:** Stage 1 (Draft) — CAD complete, pending first test print.
 
-A retro handheld cartridge-inspired magnetic display frame sized for standard 35pt toploaders. Two-piece clamshell design with a clean, blank recessed top pill and 8× 5×2 mm neodymium magnets using Cold Snap Tag™ 3-rib crush sockets for firm press-fit retention.
+A retro handheld cartridge-inspired magnetic display frame sized for standard 35pt toploaders. Two-piece clamshell design with **3 faceplate pill variants** (`CARD ROM`, `COLD SNAP`, and blank) and 8× 5×2 mm neodymium magnets using Cold Snap Tag™ 3-rib crush sockets for firm press-fit retention.
 
 <!-- markdownlint-disable MD033 -->
 <p align="center">
@@ -18,7 +18,9 @@ A retro handheld cartridge-inspired magnetic display frame sized for standard 35
 Pre-sliced `.3mf` slicer profiles belong in [`profiles/`](./profiles/), while individual `.stl` meshes are built locally into `models/` via `make` (gitignored):
 
 - **Bottom Housing:** `models/cold-snap-cartridge-bottom.stl` — Rear shell with toploader cavity and lower connector recess.
-- **Top Faceplate:** `models/cold-snap-cartridge-top.stl` — Beveled viewing frame with side rails, grip grooves, and blank oval pill.
+- **Top Faceplate (`CARD ROM`):** `models/cold-snap-cartridge-top-card-rom.stl` — Classic retro embossed pill.
+- **Top Faceplate (`COLD SNAP`):** `models/cold-snap-cartridge-top-cold-snap.stl` — Cold Snap™ branded embossed pill.
+- **Top Faceplate (Blank):** `models/cold-snap-cartridge-top-blank.stl` — Smooth empty recessed pill for custom labels/stickers.
 
 ## 🖨️ Recommended Print Settings
 
@@ -44,6 +46,7 @@ Adjust dimensions, magnet fit, or pill geometry in [`src/cold-snap-cartridge.sca
 **Key Variables:**
 
 - `part_to_render` — `"both"`, `"bottom"`, `"top"`, or `"assembled"`
+- `pill_text` — Recessed oval pill text (Default: `"CARD ROM"`, or set to `"COLD SNAP"` / `""` for blank)
 - `mag_outer_d` — Crush socket outer relief diameter (Default: `5.30 mm`)
 - `mag_tip_d` — 3-rib inscribed grip diameter (Default: `4.85 mm`)
 - `mag_depth` — Magnet bore depth (Default: `2.00 mm`)
@@ -52,12 +55,14 @@ Adjust dimensions, magnet fit, or pill geometry in [`src/cold-snap-cartridge.sca
 ### Automated Builds with Make
 
 ```bash
-# Build both bottom and top STLs
+# Build all STLs (bottom + all 3 top faceplate variants)
 make all
 
-# Build an individual part
+# Build individual parts
 make bottom
-make top
+make top-card-rom
+make top-cold-snap
+make top-blank
 
 # Clean generated meshes
 make clean

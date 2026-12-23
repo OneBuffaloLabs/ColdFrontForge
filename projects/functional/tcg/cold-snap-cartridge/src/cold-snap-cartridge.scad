@@ -58,14 +58,21 @@ grip_y_end    = 123.5;
 grip_count    = 4;
 grip_depth    = 1.5;    // Cuts from top_z (5.5) down to 4.0
 
-/* [Top Shell — Blank Recessed Oval Pill] */
-pill_cx       = cart_w / 2;
-pill_cy       = 117.0;
-pill_outer_w  = 54.88;
-pill_outer_h  = 13.0;   // Matches grip groove Y span (110.5 .. 123.5)
-pill_inner_w  = 47.0;
-pill_inner_h  = 7.0;
-pill_floor_z  = 3.0;    // Smooth empty pill floor (2.5 mm deep)
+/* [Top Shell — Recessed Oval Pill] */
+pill_cx          = cart_w / 2;
+pill_cy          = 117.0;
+pill_outer_w     = 54.88;
+pill_outer_h     = 13.0;   // Matches grip groove Y span (110.5 .. 123.5)
+pill_inner_w     = 47.0;
+pill_inner_h     = 7.0;
+pill_floor_z     = 3.0;    // Pill cavity floor (2.5 mm deep)
+pill_variant    = "card-rom"; // [card-rom, cold-snap, blank]
+pill_text        = (pill_variant == "card-rom")  ? "CARD ROM"  :
+                   (pill_variant == "cold-snap") ? "COLD SNAP" :
+                                                   "";
+pill_text_size   = 5.2;    // >= 3.70 mm FDM nozzle minimum
+pill_text_height = 2.0;    // Raised inside pill (Z = 3.0 .. 5.0, slightly recessed below rim)
+pill_text_font   = "Arial:style=Bold Italic";
 
 /* [Cold Snap Tag™ 5x2 mm Magnet Crush Sockets] */
 mag_outer_d   = 5.30;   // Outer relief cavity diameter
@@ -255,7 +262,7 @@ module cartridge_top() {
                     stadium_2d(pill_outer_w + 2.0, pill_outer_h + 2.0);
         }
 
-        // Empty recessed oval pill (branding removed)
+        // Recessed oval pill
         pill_cove_cutter();
 
         // 4x corner 5x2 mm magnet crush sockets (recessed from Z = 0 mating face up)
@@ -263,6 +270,20 @@ module cartridge_top() {
             translate([pos[0], pos[1], -EPS])
                 magnet_crush_socket(mag_depth + EPS);
         }
+    }
+
+    // Embossed pill lettering (set pill_text = "" for a blank pill)
+    if (len(pill_text) > 0) {
+        translate([pill_cx, pill_cy, pill_floor_z - EPS])
+            linear_extrude(height = pill_text_height + EPS)
+                text(
+                    pill_text,
+                    size    = pill_text_size,
+                    font    = pill_text_font,
+                    halign  = "center",
+                    valign  = "center",
+                    spacing = 1.08
+                );
     }
 }
 
