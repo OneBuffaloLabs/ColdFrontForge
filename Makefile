@@ -83,6 +83,8 @@ SCAD_SRCS := $(PROJECT_FROST)/src/frost-bite.scad \
              $(PROJECT_WEDGE)/src/cold-snap-wedge.scad \
              $(PROJECT_EXHIBIT)/src/cold-snap-exhibit.scad \
              $(PROJECT_CARTRIDGE)/src/cold-snap-cartridge.scad \
+             $(PROJECT_CARTRIDGE)/src/cold-snap-cartridge-pro.scad \
+             $(PROJECT_CARTRIDGE)/src/cartridge_core.scad \
              $(PROJECT_HELPERS)/core.scad \
              $(PROJECT_HELPERS)/filler.scad \
              $(PROJECT_CLICKER_HELPER)/mx_clicker.scad \

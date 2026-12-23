@@ -5,7 +5,7 @@
 
 > **Release Status:** Stage 1 (Draft) — CAD complete, pending first test print.
 
-A retro handheld cartridge-inspired magnetic display frame sized for standard 35pt toploaders. Two-piece clamshell design with **3 faceplate pill variants** (`CARD ROM`, `COLD SNAP`, and blank) and 8× 5×2 mm neodymium magnets using Cold Snap Tag™ 3-rib crush sockets for firm press-fit retention.
+A retro handheld cartridge-inspired magnetic display frame line with two sizes: **Base** (35pt toploaders) and **Pro** (PSA & TAG graded slabs). Both feature a two-piece clamshell design, **3 faceplate pill variants**, and 8× 5×2 mm neodymium magnets using Cold Snap Tag™ 3-rib crush sockets for firm press-fit retention.
 
 <!-- markdownlint-disable MD033 -->
 <p align="center">
@@ -17,10 +17,19 @@ A retro handheld cartridge-inspired magnetic display frame sized for standard 35
 
 Pre-sliced `.3mf` slicer profiles belong in [`profiles/`](./profiles/), while individual `.stl` meshes are built locally into `models/` via `make` (gitignored):
 
-- **Bottom Housing:** `models/cold-snap-cartridge-bottom.stl` — Rear shell with toploader cavity and lower connector recess.
-- **Top Faceplate (`CARD ROM`):** `models/cold-snap-cartridge-top-card-rom.stl` — Classic retro embossed pill.
-- **Top Faceplate (`COLD SNAP`):** `models/cold-snap-cartridge-top-cold-snap.stl` — Cold Snap™ branded embossed pill.
-- **Top Faceplate (Blank):** `models/cold-snap-cartridge-top-blank.stl` — Smooth empty recessed pill for custom labels/stickers.
+### Base — 35pt Toploader (`models/base/`, 89.0 × 131.0 mm)
+
+- **Bottom Housing:** `models/base/cold-snap-cartridge-bottom.stl` — Rear shell (`9.0 mm`) with `80.0 × 105.0 mm` toploader cavity.
+- **Top Faceplate (`CARD ROM`):** `models/base/cold-snap-cartridge-top-card-rom.stl` — Classic retro embossed pill.
+- **Top Faceplate (`COLD SNAP`):** `models/base/cold-snap-cartridge-top-cold-snap.stl` — Cold Snap™ branded embossed pill.
+- **Top Faceplate (Blank):** `models/base/cold-snap-cartridge-top-blank.stl` — Smooth empty recessed pill for custom labels/stickers.
+
+### Pro — PSA & TAG Graded Slab (`models/pro/`, 93.0 × 168.0 mm)
+
+- **Bottom Housing:** `models/pro/cold-snap-cartridge-pro-bottom.stl` — Rear shell (`10.7 mm`) with `81.5 × 137.5 × 7.7 mm` universal PSA/TAG slab bay.
+- **Top Faceplate (`SLAB ROM`):** `models/pro/cold-snap-cartridge-pro-top-slab-rom.stl` — Classic retro embossed pill.
+- **Top Faceplate (`COLD SNAP`):** `models/pro/cold-snap-cartridge-pro-top-cold-snap.stl` — Cold Snap™ branded embossed pill.
+- **Top Faceplate (Blank):** `models/pro/cold-snap-cartridge-pro-top-blank.stl` — Smooth empty recessed pill for custom labels/stickers.
 
 ## 🖨️ Recommended Print Settings
 
@@ -36,33 +45,34 @@ Pre-sliced `.3mf` slicer profiles belong in [`profiles/`](./profiles/), while in
 
 ## 🔩 Hardware Required
 
-- **8× 5×2 mm Neodymium Disc Magnets** (4 in bottom housing, 4 in top faceplate; N35 or N52)
+- **8× 5×2 mm Neodymium Disc Magnets per frame** (4 in bottom housing, 4 in top faceplate; N35 or N52)
 - *(Optional)* Small drop of CA / super glue if your printer tolerances run loose
 
 ## 🛠️ Customizing with OpenSCAD
 
-Adjust dimensions, magnet fit, or pill geometry in [`src/cold-snap-cartridge.scad`](src/cold-snap-cartridge.scad).
+Shared geometry lives in [`src/cartridge_core.scad`](src/cartridge_core.scad), with per-size configs in [`src/cold-snap-cartridge.scad`](src/cold-snap-cartridge.scad) (Base) and [`src/cold-snap-cartridge-pro.scad`](src/cold-snap-cartridge-pro.scad) (Pro).
 
 **Key Variables:**
 
 - `part_to_render` — `"both"`, `"bottom"`, `"top"`, or `"assembled"`
-- `pill_text` — Recessed oval pill text (Default: `"CARD ROM"`, or set to `"COLD SNAP"` / `""` for blank)
+- `pill_variant` — Base: `"card-rom"`, `"cold-snap"`, `"blank"` | Pro: `"slab-rom"`, `"cold-snap"`, `"blank"`
 - `mag_outer_d` — Crush socket outer relief diameter (Default: `5.30 mm`)
 - `mag_tip_d` — 3-rib inscribed grip diameter (Default: `4.85 mm`)
 - `mag_depth` — Magnet bore depth (Default: `2.00 mm`)
-- `pocket_w` / `pocket_h` — 35pt toploader cavity size (Default: `80.0 × 105.0 mm`)
 
 ### Automated Builds with Make
 
 ```bash
-# Build all STLs (bottom + all 3 top faceplate variants)
+# Build all Base + Pro STLs (8 total)
 make all
 
+# Build a single tier
+make base
+make pro
+
 # Build individual parts
-make bottom
-make top-card-rom
-make top-cold-snap
-make top-blank
+make base-top-card-rom
+make pro-top-slab-rom
 
 # Clean generated meshes
 make clean
@@ -73,7 +83,7 @@ make clean
 1. Double-check magnet polarity between mating corner pairs before pressing them in.
 2. Press all 4× 5×2 mm magnets flush into the bottom housing crush sockets (add a tiny drop of super glue if needed).
 3. Press the 4 matching 5×2 mm magnets flush into the top faceplate mating face with opposing polarity so the halves snap together cleanly.
-4. Drop a standard 35pt toploader into the bottom pocket and snap the top faceplate closed.
+4. Drop a standard 35pt toploader (Base) or PSA/TAG graded slab (Pro) into the bottom pocket and snap the top faceplate closed.
 
 ---
 
