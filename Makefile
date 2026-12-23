@@ -38,7 +38,8 @@ PROJECT_CADDY  := $(TCG_DIR)/cold-snap-desk-caddy
 PROJECT_SORTER := $(TCG_DIR)/cold-snap-sorter
 PROJECT_WEDGE  := $(TCG_DIR)/cold-snap-wedge
 PROJECT_EXHIBIT:= $(TCG_DIR)/cold-snap-exhibit
-TCG_ALL        := $(PROJECT_CADDY) $(PROJECT_SORTER) $(PROJECT_WEDGE) $(PROJECT_EXHIBIT)
+PROJECT_CARTRIDGE := $(TCG_DIR)/cold-snap-cartridge
+TCG_ALL        := $(PROJECT_CADDY) $(PROJECT_SORTER) $(PROJECT_WEDGE) $(PROJECT_EXHIBIT) $(PROJECT_CARTRIDGE)
 
 # Contest Submissions
 PROJECT_FROST   := projects/contests/creality-cloud/bottle-can-opener/entry-1-frost-bite
@@ -81,6 +82,7 @@ SCAD_SRCS := $(PROJECT_FROST)/src/frost-bite.scad \
              $(PROJECT_SORTER)/src/cold-snap-sorter.scad \
              $(PROJECT_WEDGE)/src/cold-snap-wedge.scad \
              $(PROJECT_EXHIBIT)/src/cold-snap-exhibit.scad \
+             $(PROJECT_CARTRIDGE)/src/cold-snap-cartridge.scad \
              $(PROJECT_HELPERS)/core.scad \
              $(PROJECT_HELPERS)/filler.scad \
              $(PROJECT_CLICKER_HELPER)/mx_clicker.scad \
@@ -94,7 +96,7 @@ LINT_TARGETS := $(addprefix lint-,$(SCAD_SRCS))
         clickers charging-wing-clicker \
         printer-mods k2-se tool-holder \
         snapnote \
-        tcg caddy desk-caddy sorter wedge exhibit \
+        tcg caddy desk-caddy sorter wedge exhibit cartridge \
         contests frost-bite \
         helpers clicker-jig $(HELPERS_ALL)
 
@@ -128,6 +130,7 @@ caddy desk-caddy:                  $(PROJECT_CADDY)
 sorter:                            $(PROJECT_SORTER)
 wedge:                             $(PROJECT_WEDGE)
 exhibit:                           $(PROJECT_EXHIBIT)
+cartridge:                         $(PROJECT_CARTRIDGE)
 frost-bite:                        $(PROJECT_FROST)
 clicker-jig:                       $(PROJECT_CLICKER_HELPER)
 
@@ -198,6 +201,7 @@ help:
 	$(info   make sorter                            Cold Snap Sorter Bay & Frost Links)
 	$(info   make wedge                             Cold Snap Wedge Card Dividers)
 	$(info   make exhibit                           Cold Snap Exhibit Pedestal & Easel)
+	$(info   make cartridge                         Cold Snap Cartridge (Retro 35pt Toploader Display))
 	$(info   make frost-bite                        Frost-Bite Bottle & Can Opener)
 	$(info   make clicker-jig                       MX Clicker Fit & Tolerance Test Jig)
 	@cd .
