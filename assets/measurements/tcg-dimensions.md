@@ -60,6 +60,27 @@ Both PSA and TAG slabs share the same 80.0 mm width and ~6.5 mm thickness. Becau
 
 ---
 
+## Cold Snap Slab Reference (Magnetic 35pt Toploader Enclosure)
+
+Parametric dimensions for the two-piece magnetic enclosure (`commercial/tcg/cold-snap-slab/src/cold-snap-slab.scad`) engineered to hold a standard 35pt rigid toploader with a swappable magnetic Cold Snap Tag™ header. Matches the universal slab footprint so it fits standard PSA/TAG display stands and slots.
+
+| Feature / Cavity | Width (X) | Height (Y) | Depth / Thickness (Z) | Notes |
+| :--------------- | :-------- | :--------- | :-------------------- | :---- |
+| **Outer Slab Profile** | 81.5 mm | 136.0 mm | 7.6 mm (3.8 mm / plate) | 3.5 mm corner radius; matches `UNIVERSAL_SLAB_SLOT`. |
+| **35pt Toploader Raw** | 76.2 mm | 101.6 mm | 2.0 mm | Standard 3.0" × 4.0" rigid toploader. |
+| **Toploader Pocket** | 76.5 mm | 102.0 mm | 2.15 mm | Snug fit (+0.30 W / +0.40 H / +0.15 T clearance), 8.5 mm bottom offset. |
+| **Viewing Window** | 62.5 mm | 89.0 mm | Through (3.8 mm) | 2.0 mm corner radius; 2.8 mm bottom pad above pocket floor (`Y = 11.3 mm`). |
+| **Trading Card (Ref)** | 63.5 mm | 88.9 mm | — | Standard TCG card (2.5" × 3.5"); window frames card edges cleanly. |
+| **Back Logo Cutout** | 52.0 mm | Auto | Through (3.8 mm) | Centered in toploader pocket (`Y = 59.5 mm`) on `back_plate` (`logo` style). |
+
+**Magnet & Header Layout (`5.0 × 2.0 mm` Neodymium Discs, 12× total):**
+
+- **Corner Frame Magnets (8× total, 4 per plate):** 5.0 mm X-margin from left/right edges; bottom centers at `Y = 4.25 mm`, top centers at `Y = 131.0 mm` (`slab_h - 5.0 mm`), 2.0 mm socket depth.
+- **Swappable Tag Header Seat (2× in front plate, 2× in tag):** Flush face centered at `Y = 121.5 mm` with **36.0 mm** center-to-center spacing (`TAG_MAG_SPACING`), 2.0 mm socket depth.
+- **Socket Geometry:** Delegated to `tag_magnet_socket_cutter` in `cold-snap-tag-core.scad` (supports `smooth` 5.10 mm bore or `crush_rib` 5.30 mm outer / 4.85 mm rib grip).
+
+---
+
 ## OpenSCAD Reference Variables
 
 Ready to copy into any `.scad` script:
@@ -110,6 +131,23 @@ RX_CAP_CLEARANCE          = 0.25;
 RX_LABEL_EXTENDED         = [68.0, 42.0, 2.2];
 RX_LABEL_STANDARD         = [68.0, 22.0, 2.2];
 RX_LABEL_MAG_SPACING      = 36.0;
+
+// Cold Snap Slab (Magnetic 35pt Toploader Enclosure Specs)
+SLAB_OUTER_DIM            = [81.5, 136.0, 7.6];
+SLAB_PLATE_THICKNESS      = 3.8;
+SLAB_CORNER_RADIUS        = 3.5;
+SLAB_TL_RAW_DIM           = [76.2, 101.6, 2.0];
+SLAB_TL_POCKET_DIM        = [76.5, 102.0, 2.15];
+SLAB_TL_OFFSET_BOTTOM     = 8.5;
+SLAB_WINDOW_DIM           = [62.5, 89.0];
+SLAB_WINDOW_CORNER_R      = 2.0;
+SLAB_WINDOW_BOTTOM_PAD    = 2.8;
+SLAB_LOGO_WIDTH           = 52.0;
+SLAB_MAG_MARGIN_X         = 5.0;
+SLAB_MAG_BOTTOM_Y         = 4.25;
+SLAB_MAG_TOP_Y            = 131.0;
+SLAB_TAG_CENTER_Y         = 121.5;
+SLAB_TAG_MAG_SPACING      = 36.0;
 
 // Backward-compatible Script aliases
 SCRIPT_CAVITY_DIM         = RX_CAVITY_DIM;
