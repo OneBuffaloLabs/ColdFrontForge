@@ -15,11 +15,13 @@ A retro handheld cartridge-inspired magnetic display frame line with two sizes: 
 
 ## 📥 Download & Print Profiles
 
-Pre-sliced `.3mf` slicer profiles belong in [`profiles/`](./profiles/), while individual `.stl` meshes are built locally into `models/` via `make` (gitignored):
+Pre-sliced `.3mf` slicer profiles live in [`profiles/`](./profiles/), while individual `.stl` meshes are built locally into `models/` via `make` (gitignored):
+
+- **Base Blank Slicer Profile:** [`profiles/cold-snap-cartridge.3mf`](profiles/cold-snap-cartridge.3mf) — Creality K2 SE (`0.4 mm`), Plate 1 (`cold-snap-cartridge-bottom.stl` + `cold-snap-cartridge-top-blank.stl`).
 
 ### Base — 35pt Toploader (`models/base/`, 89.0 × 131.0 mm)
 
-- **Bottom Housing:** `models/base/cold-snap-cartridge-bottom.stl` — Rear shell (`9.0 mm`) with `80.0 × 105.0 mm` toploader cavity.
+- **Bottom Housing:** `models/base/cold-snap-cartridge-bottom.stl` — Rear shell (`9.0 mm`) with `76.5 × 102.0 mm` toploader cavity.
 - **Top Faceplate (`CARD ROM`):** `models/base/cold-snap-cartridge-top-card-rom.stl` — Classic retro embossed pill.
 - **Top Faceplate (`COLD SNAP`):** `models/base/cold-snap-cartridge-top-cold-snap.stl` — Cold Snap™ branded embossed pill.
 - **Top Faceplate (Blank):** `models/base/cold-snap-cartridge-top-blank.stl` — Smooth empty recessed pill for custom labels/stickers.
@@ -35,13 +37,19 @@ Pre-sliced `.3mf` slicer profiles belong in [`profiles/`](./profiles/), while in
 
 ### Structural Settings (Single Color)
 
-- **Primary Material:** PLA+ (any color)
-- **Layer Height:** 0.16 mm–0.20 mm (0.16 mm recommended for smooth oval pill cove)
+- **Primary Material:** PLA / PLA+ (any color)
+- **Layer Height:**
+  - **Bottom / Back Housing:** `0.20 mm` (all flat/vertical walls; `0.24 mm` also works for quick fit checks)
+  - **Top / Front Faceplate:** `0.16 mm` per-object override (or variable/adaptive layer height for `Z = 3.0–5.5 mm`) for a smooth oval pill cove, window bevel, and side rails
+- **Wall Generator:** **Arachne** (recommended even for the blank version so the 3 triangular magnet crush ribs, narrow grip-groove lands, and `5.2 mm` embossed text print cleanly)
 - **Wall Loops:** 3 walls
 - **Top / Bottom Shells:** 5 top, 4 bottom
 - **Infill:** 15% Gyroid
-- **Supports:** None required
-- **Brim:** None required on clean PEI
+- **Elephant's Foot Compensation:** `0.15 mm` (`1` layer) — prevents first-layer squish from pinching the top faceplate's downward-opening magnet crush sockets
+- **Supports:** None required (the blind `5.30 mm` magnet socket roofs at `Z = 2.0 mm` bridge cleanly)
+- **Brim:** None required on clean PEI; let the plate cool before removing parts so mating faces stay flat
+- **Ironing *(Optional, off by default)*:** Leave off for prototypes. If testing ironing, enable it **only on the top faceplate** (the visible back face sits on the PEI bed and upward rear surfaces are hidden/mating). Use **All top surfaces** to smooth the blank pill floor (`Z = 3.0 mm`), grip-groove floors (`Z = 4.0 mm`), and bezel (`Z = 5.5 mm`), or **Topmost surface** for the main bezel only.
+- **Multi-Color Text *(Optional)*:** Paint embossed pill lettering directly in the slicer rather than using a Z-height color swap at `Z = 3.0 mm`, since the pill cove and bevels also rise past `Z = 3.0 mm`.
 
 ## 🔩 Hardware Required
 
