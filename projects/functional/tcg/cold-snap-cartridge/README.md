@@ -88,10 +88,15 @@ make clean
 
 ## 🧩 Assembly Instructions
 
-1. Double-check magnet polarity between mating corner pairs before pressing them in.
-2. Press all 4× 5×2 mm magnets flush into the bottom housing crush sockets (add a tiny drop of super glue if needed).
-3. Press the 4 matching 5×2 mm magnets flush into the top faceplate mating face with opposing polarity so the halves snap together cleanly.
-4. Drop a standard 35pt toploader (Base) or PSA/TAG graded slab (Pro) into the bottom pocket and snap the top faceplate closed.
+1. **Test Magnet Polarity:** Verify pole attraction across all 4 cartridge corners so the top faceplate and bottom housing mate cleanly.
+   - **Applicator Tool Polarity Rule** *(matches Cold Snap Slab)*: If using the 3D-printed Cold Front Forge Magnet Applicator:
+     - **Top Faceplate (Front):** Install all 4 corner magnets into the mating face using the **Positive (+)** applicator side.
+     - **Bottom Housing (Back):** Install all 4 corner magnets into the mating face using the **Negative (−)** applicator side.
+2. **Seat Frame Magnets:**
+   - The `5.30 mm` outer / `4.85 mm` 3-rib crush sockets are designed for press-fit retention. If adding CA / super glue for long-term hold, apply a micro-film along the internal vertical sidewalls using a toothpick. **Do not puddle glue on the socket floor**, as the magnet acts like a piston and forces excess adhesive onto the mating surface.
+   - Press all 8× `5×2 mm` magnets flush into the sockets. If squeeze-out occurs, wipe immediately with a dry swab, or let it cure and remove cleanly with 91%+ IPA and a flat chisel blade.
+3. **Allow Full Cure** *(if using CA glue)*: Let the adhesive cure in a ventilated area for at least 30 minutes before inserting a toploader or graded slab to prevent cyanoacrylate off-gassing fog on plastic/acrylic surfaces.
+4. **Load Display:** Drop a standard 35pt toploader (Base) or PSA/TAG graded slab (Pro) into the bottom housing cavity and snap the top faceplate closed.
 
 ---
 
