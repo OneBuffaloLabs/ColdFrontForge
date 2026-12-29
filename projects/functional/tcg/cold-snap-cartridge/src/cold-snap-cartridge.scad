@@ -18,7 +18,7 @@ cart_h        = 131.0;
 corner_r      = 0.5;
 notch_w       = 7.0;
 notch_h       = 5.0;
-bottom_z      = 9.0;
+bottom_z      = 6.5;
 top_z         = 5.5;
 
 /* [Bottom Shell — Toploader Pocket] */
@@ -26,7 +26,7 @@ pocket_w      = 76.5;   // Fits 76.0–76.2 mm 35pt toploader (snug, matches Col
 pocket_h      = 102.0;  // Fits 101.0–101.6 mm 35pt toploader (snug, matches Cold Snap Slab)
 pocket_x      = (cart_w - pocket_w) / 2; // 6.25 mm left/right walls (centered)
 pocket_y      = 15.0;   // Y = 15.0 .. 117.0
-pocket_floor  = 5.5;    // 3.5 mm pocket depth inside 9.0 mm shell
+pocket_floor  = 4.0;    // 2.5 mm pocket depth inside 6.5 mm shell (fits 2.0 mm toploader + 0.5 mm)
 
 // Lower cartridge connector recess
 slot_x        = 8.0;

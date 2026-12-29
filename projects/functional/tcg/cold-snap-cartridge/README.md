@@ -21,7 +21,7 @@ Pre-sliced `.3mf` slicer profiles live in [`profiles/`](./profiles/), while indi
 
 ### Base — 35pt Toploader (`models/base/`, 89.0 × 131.0 mm)
 
-- **Bottom Housing:** `models/base/cold-snap-cartridge-bottom.stl` — Rear shell (`9.0 mm`) with `76.5 × 102.0 mm` toploader cavity.
+- **Bottom Housing:** `models/base/cold-snap-cartridge-bottom.stl` — Rear shell (`6.5 mm`) with `76.5 × 102.0 mm` toploader cavity.
 - **Top Faceplate (`CARD ROM`):** `models/base/cold-snap-cartridge-top-card-rom.stl` — Classic retro embossed pill.
 - **Top Faceplate (`COLD SNAP`):** `models/base/cold-snap-cartridge-top-cold-snap.stl` — Cold Snap™ branded embossed pill.
 - **Top Faceplate (Blank):** `models/base/cold-snap-cartridge-top-blank.stl` — Smooth empty recessed pill for custom labels/stickers.
