@@ -28,7 +28,7 @@ Pre-sliced `.3mf` slicer profiles live in [`profiles/`](./profiles/), while indi
 
 ### Pro — PSA & TAG Graded Slab (`models/pro/`, 93.0 × 168.0 mm)
 
-- **Bottom Housing:** `models/pro/cold-snap-cartridge-pro-bottom.stl` — Rear shell (`10.7 mm`) with `81.5 × 137.5 × 7.7 mm` universal PSA/TAG slab bay.
+- **Bottom Housing:** `models/pro/cold-snap-cartridge-pro-bottom.stl` — Rear shell (`10.0 mm`) with `80.5 × 137.0 × 7.0 mm` universal PSA/TAG slab bay.
 - **Top Faceplate (`SLAB ROM`):** `models/pro/cold-snap-cartridge-pro-top-slab-rom.stl` — Classic retro embossed pill.
 - **Top Faceplate (`COLD SNAP`):** `models/pro/cold-snap-cartridge-pro-top-cold-snap.stl` — Cold Snap™ branded embossed pill.
 - **Top Faceplate (Blank):** `models/pro/cold-snap-cartridge-pro-top-blank.stl` — Smooth empty recessed pill for custom labels/stickers.

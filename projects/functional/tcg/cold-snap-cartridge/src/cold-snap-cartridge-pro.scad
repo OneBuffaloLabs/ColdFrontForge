@@ -19,16 +19,16 @@ cart_h        = 168.0;
 corner_r      = 0.5;
 notch_w       = 7.0;
 notch_h       = 5.0;
-pocket_depth  = 7.7;    // Raw 6.5 mm slab + 1.2 mm clearance (UNIVERSAL_SLAB_SLOT)
+pocket_depth  = 7.0;    // Raw 6.5 mm slab + 0.5 mm clearance (matches Base)
 pocket_floor  = 3.0;    // Sturdy rear wall
-bottom_z      = pocket_floor + pocket_depth; // 10.7 mm (16.2 mm total assembled)
+bottom_z      = pocket_floor + pocket_depth; // 10.0 mm (15.5 mm total assembled)
 top_z         = 5.5;
 
 /* [Bottom Shell — Universal PSA / TAG Slab Pocket] */
-pocket_w      = 81.5;   // Raw 80.0 mm slab + 1.5 mm clearance
-pocket_h      = 137.5;  // Raw 136.0 mm PSA slab + 1.5 mm clearance (fits TAG too)
-pocket_x      = (cart_w - pocket_w) / 2; // 5.75 mm left/right walls
-pocket_y      = 15.0;   // Matches Base lower band (Y = 15.0 .. 152.5)
+pocket_w      = 80.5;   // Raw 80.0 mm slab + 0.5 mm clearance (matches Base)
+pocket_h      = 137.0;  // Raw 136.0 mm PSA slab + 1.0 mm clearance (fits TAG too; matches Base)
+pocket_x      = (cart_w - pocket_w) / 2; // 6.25 mm left/right walls
+pocket_y      = 15.0;   // Matches Base lower band (Y = 15.0 .. 152.0)
 
 // Lower cartridge connector recess
 slot_x        = 8.0;
